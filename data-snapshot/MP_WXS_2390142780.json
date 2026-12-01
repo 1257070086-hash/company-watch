@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "d0d99d165bc7fa28d6abb0079131b070ff28bd88a957632ed9939cf7e3065897",
+      "title": "今年的 re:Invent，真的有点不一样！",
+      "url": "https://i.hhbboo.com/go/7KAdIT12T9UBARUKARAmAAAAAJ4HmhkyMzkwMTQyNzgwUny-q8LCxEIQh07PMjcvM7zoMr2XAKwSWhq0951qBL8HwMQZQDEGG8FnsEGD6pgFOLU35LIh",
+      "content_html": "",
+      "description": "今年的 re:Invent，品牌全面焕新，从会场视觉到互动体验，刚踏入现场，新鲜感就扑面而来。 有人排队登上 Kiro 星际飞船，有人一身金色穿搭惊艳全场，还有人忙着把可爱的 Kiro 小幽灵周边带回家。 当然，每年 re:Invent 的经典打卡点——开发者涂鸦墙也没有缺席，今年又收集了来自世界各地开发者的奇思妙想。主舞台之外，还有机会与 Werner Vogels 不期而遇！ 硬核技术、有趣灵魂、大胆创意，都在这里相遇。 大会期间，InfoQ 一线记者每天精选 9 张现场高光图，陪你喝着早咖啡，解锁 re:Invent 的科技新鲜事！ #早咖啡 #reInvent2026 #亚马逊云科技 #全球开发者 #科技前沿 #InfoQ",
+      "body_text": "今年的 re:Invent，品牌全面焕新，从会场视觉到互动体验，刚踏入现场，新鲜感就扑面而来。 有人排队登上 Kiro 星际飞船，有人一身金色穿搭惊艳全场，还有人忙着把可爱的 Kiro 小幽灵周边带回家。 当然，每年 re:Invent 的经典打卡点——开发者涂鸦墙也没有缺席，今年又收集了来自世界各地开发者的奇思妙想。主舞台之外，还有机会与 Werner Vogels 不期而遇！ 硬核技术、有趣灵魂、大胆创意，都在这里相遇。 大会期间，InfoQ 一线记者每天精选 9 张现场高光图，陪你喝着早咖啡，解锁 re:Invent 的科技新鲜事！ #早咖啡 #reInvent2026 #亚马逊云科技 #全球开发者 #科技前沿 #InfoQ",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_png/hLLZnAbUwNjSxICpSYR60d12cPvOoHQqmDN7bUkG7cJDdg4IlI65er7w6hVar5icQN3PibAe7ia1peia82KRSUNgQibPt7CA0XgaC4Hicas1vHT18/0?wx_fmt=png&from=appmsg",
+      "date_modified": "2026-12-01T06:30:00Z",
+      "date_published": "2026-12-01T06:30:00Z",
+      "summary": "今年 re:Invent 品牌全面焕新，从会场视觉到互动体验均有变化：现场可排队登上 Kiro 星际飞船、把 Kiro 小幽灵周边带回家，经典开发者涂鸦墙继续收集全球开发者的奇思妙想，主舞台之外还有机会偶遇 Werner Vogels。大会期间 InfoQ 一线记者每天精选 9 张现场高光图。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "5d2bdfcc05006acf99fd577fc75ef71fe1e63d7a2556d7688a9c5e8a88cc269a",
+        "generated_at": "2026-12-01T06:54:04.979503Z"
+      }
+    },
+    {
       "id": "65efcfe03db493c14ae6c8af02df2a3fcf63e55fc2d3b1eb792cd132f867921f",
       "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
       "url": "https://i.hhbboo.com/go/z3-9vQ4CxvYBARUKARAmAAAAAJ4HmekyMzkwMTQyNzgwnAHwa-uShMRvxzfSLXJJX7wSqJSws608kkh7v6O3okwKlmTl47JNvUil1gwCmiBDWIZucv8J",
