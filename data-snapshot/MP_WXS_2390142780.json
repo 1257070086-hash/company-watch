@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "2458986d87b8b2bd132f98ff7ec169c0cc7df5b3de35f1f1271a748a7b15a949",
+      "title": "今天的 re:Invent，信息量爆棚！",
+      "url": "https://i.hhbboo.com/go/AWd-u6X6vD4BARUKARAmAAAAAJ4Hmk0yMzkwMTQyNzgwMgPonvZ97s50FKtnhz-e87wuHmpcqTNCN7__hHpw_8LCDiaLW7bJ4Rj-J1km3xjivqXC7NlK",
+      "content_html": "",
+      "description": "Agent 正在接管更多工作，AI 的下一站是什么？ 从帮开发者写代码，到自主完成开发任务、调用工具、管理数据，AI Agent 正在进入软件生产的更多环节。 今年的 re:Invent，两场 Keynote 带来了不少新信号：Kiro Crew 让多个 Agent 像团队一样分工协作，Strands Harness 探索如何让 Agent 跑得更快、更省，Amazon Ergo 和 Trainium3SR 则把模型能力与推理效率推向新的阶段。 与此同时，从 AWS Context 正式 GA，到 Matt Garman 与 Sam Altman 同台交流，企业数据上下文、Agent 安全治理与运行成本，也成为大会的重要议题。 技术发布之外，现场同样精彩。CEO Keynote 会场外一大早就排起长队，Builder Zone 里也坐满了专注探索的开发者。从追踪前沿技术到亲手实践创新，全球开发者用自己的方式感受着这场科技盛会的魅力。 ☕ 一杯早咖啡，技术抢鲜看！这一期《re:Invent 早咖啡》，跟随 InfoQ 一线记者的镜头，捕捉前沿技术新进展，感受全球开发者的创新热情！ #早咖啡 #reInvent2026 #亚马逊云科技 #AI Agent #全球开发者 #科技前沿 #InfoQ",
+      "body_text": "Agent 正在接管更多工作，AI 的下一站是什么？ 从帮开发者写代码，到自主完成开发任务、调用工具、管理数据，AI Agent 正在进入软件生产的更多环节。 今年的 re:Invent，两场 Keynote 带来了不少新信号：Kiro Crew 让多个 Agent 像团队一样分工协作，Strands Harness 探索如何让 Agent 跑得更快、更省，Amazon Ergo 和 Trainium3SR 则把模型能力与推理效率推向新的阶段。 与此同时，从 AWS Context 正式 GA，到 Matt Garman 与 Sam Altman 同台交流，企业数据上下文、Agent 安全治理与运行成本，也成为大会的重要议题。 技术发布之外，现场同样精彩。CEO Keynote 会场外一大早就排起长队，Builder Zone 里也坐满了专注探索的开发者。从追踪前沿技术到亲手实践创新，全球开发者用自己的方式感受着这场科技盛会的魅力。 ☕ 一杯早咖啡，技术抢鲜看！这一期《re:Invent 早咖啡》，跟随 InfoQ 一线记者的镜头，捕捉前沿技术新进展，感受全球开发者的创新热情！ #早咖啡 #reInvent2026 #亚马逊云科技 #AI Agent #全球开发者 #科技前沿 #InfoQ",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/sz_mmbiz_png/hLLZnAbUwNhjLmhpzTo52Ifx9ZSXiaIeIKp14RDUQULZZYje6TtcoxicIn2owz3hEkHOYNbav1M6l7ibsctMB3aeOAydOviccXJbeiaYeQ1fibrXE/0?wx_fmt=png&from=appmsg",
+      "date_modified": "2026-12-02T01:26:49Z",
+      "date_published": "2026-12-02T01:26:49Z",
+      "summary": "今年 re:Invent 上，Kiro Crew 支持多个 Agent 像团队一样分工协作，Strands Harness 探索让 Agent 运行更快、更省，Amazon Ergo 和 Trainium3SR 提升模型能力与推理效率；AWS Context 正式 GA，企业数据上下文、Agent 安全治理与运行成本成为大会重要议题。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "f65f5f8b61dcbf291fe584106989c60bd8be137b434533097da3c089700eaf88",
+        "generated_at": "2026-12-02T01:34:18.908079Z"
+      }
+    },
+    {
       "id": "f066f7ae76168536c4dd2383f3b85c0d524f6b97564576ea1a2bd4fbf0d906eb",
       "title": "DeepSeek 开源昇腾生产级推理代码：三步走通国产算力闭环，正逢英伟达收紧全球合规准入",
       "url": "https://i.hhbboo.com/go/9mIWqlbprIEBARUKARAmAAAAAJ4HmjUyMzkwMTQyNzgwxanMyClXewmpPyGIvWilV7wV2Pn7rlT8sWbLNmxEcA1YHAsxmbVHley-W3eqFbN46Q3Umj8o",
