@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T07:54:19.564659Z",
+  "generatedAt": "2026-12-02T08:14:16.655346Z",
   "model": "deepseek-flash",
   "promptVersion": "full-body-v1",
   "basis": "full_body",
   "mode": "new_articles_only",
-  "completed": 1,
+  "completed": 0,
   "failed": 0,
   "errors": [],
   "status": "success",
   "pendingAfterRun": 0,
-  "pendingBeforeRun": 1,
+  "pendingBeforeRun": 0,
   "skippedCurrent": 0,
   "skippedShort": 0,
-  "skippedKnown": 4554,
+  "skippedKnown": 4555,
   "rateLimited": false,
   "usage": {
-    "inputTokens": 810,
-    "outputTokens": 117
+    "inputTokens": 0,
+    "outputTokens": 0
   }
 }
