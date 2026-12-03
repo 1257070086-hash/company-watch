@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "5a507531f17233134a4934f58e895d64bba81b8f8860dadfda0970c25eba92bb",
+      "title": "AI 不只要聪明，还要真正懂业务！",
+      "url": "https://i.hhbboo.com/go/Ol280A9nWgkBARUKARAmAAAAAJ4Hmt0yMzkwMTQyNzgwu9_pshl4QnlLMHb5cY4X57yETFNO9X7qqSjfuNCQmM2mDOrBTTUWPBdHBP4l5jJ8j5H6_-A6",
+      "content_html": "",
+      "description": "当 Agent 开始承担更多工作，企业的数据基础设施需要发生怎样的变化？ 今天的 re:Invent，Data and AI Keynote 带来了不少新思路：Context 让 Agent 更好地理解企业业务，Amazon Aurora 为 Agent 提供独立的数据库分支环境，DuckDB 更是在一台 MacBook 上，用约 2 秒完成了 30 亿行数据的聚合查询。 从数据发现、上下文管理到多 Agent 协同运维，再到真实企业的落地经验，AI 技术创新正在深入企业生产的更多环节。 走出 Keynote 会场，我们还在大中华区展台遇见了涂鸦智能、安克创新等熟悉的中国科技品牌。在 Quick 体验区，开发者可以感受 AI 从回答问题到执行任务的变化；在色彩斑斓的休息区，大家或交流技术心得，或享受片刻闲暇，为高密度的技术探索留出一点放松时间。 继续跟随 InfoQ 一线记者的镜头，解锁 Agent 时代的数据技术新进展，发现 re:Invent 更多精彩瞬间！ #早咖啡 #reInvent2026 #亚马逊云科技 #AIAgent #全球开发者 #科技前沿 #InfoQ",
+      "body_text": "当 Agent 开始承担更多工作，企业的数据基础设施需要发生怎样的变化？ 今天的 re:Invent，Data and AI Keynote 带来了不少新思路：Context 让 Agent 更好地理解企业业务，Amazon Aurora 为 Agent 提供独立的数据库分支环境，DuckDB 更是在一台 MacBook 上，用约 2 秒完成了 30 亿行数据的聚合查询。 从数据发现、上下文管理到多 Agent 协同运维，再到真实企业的落地经验，AI 技术创新正在深入企业生产的更多环节。 走出 Keynote 会场，我们还在大中华区展台遇见了涂鸦智能、安克创新等熟悉的中国科技品牌。在 Quick 体验区，开发者可以感受 AI 从回答问题到执行任务的变化；在色彩斑斓的休息区，大家或交流技术心得，或享受片刻闲暇，为高密度的技术探索留出一点放松时间。 继续跟随 InfoQ 一线记者的镜头，解锁 Agent 时代的数据技术新进展，发现 re:Invent 更多精彩瞬间！ #早咖啡 #reInvent2026 #亚马逊云科技 #AIAgent #全球开发者 #科技前沿 #InfoQ",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_png/hLLZnAbUwNjpSf7KKicPnUOBSIItmFagaesypm1FZrVkoyvJ3m7VYYBUEgXRle2DIZ3sHM59GoJVpzwAHMTauwicvqb83IibA9tJ7icIIPxz6Xw/0?wx_fmt=png&from=appmsg",
+      "date_modified": "2026-12-03T04:43:31Z",
+      "date_published": "2026-12-03T04:43:31Z",
+      "summary": "re:Invent 的 Data and AI Keynote 展示了 Agent 时代数据基础设施的新进展：Context 帮助 Agent 理解企业业务，Amazon Aurora 为 Agent 提供独立的数据库分支环境，DuckDB 在一台 MacBook 上约 2 秒完成 30 亿行数据聚合查询，覆盖数据发现、上下文管理到多 Agent 协同运维等环节。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "4aaf599e901046c22d2e9de2da8c1682fe3c4e8665710cb983dea7e04d84e6f2",
+        "generated_at": "2026-12-03T05:14:21.774965Z"
+      }
+    },
+    {
       "id": "954692aaaa5d7e686105264c1728974be27fa7272638d5189cfbdee8065518ef",
       "title": "云计算的客户，正在从人变成 Agent",
       "url": "https://i.hhbboo.com/go/O45nnBjjV2UBARUKARAmAAAAAJ4HmoUyMzkwMTQyNzgw3MsHGq2SnHRS_qJK8LcTeLzcL8c2k7qzA4tr5c70QUhYIFPdpqbrBDAFHedxaUk7tJ-Lfmgb",
