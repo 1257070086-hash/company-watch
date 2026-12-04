@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "28f647b309b5af708d0962eb7d87f7163fbf7eb1fed26318295de13be3eb9f7a",
+      "title": "AI 开始重塑底层技术！",
+      "url": "https://i.hhbboo.com/go/l84UwSLmOm0BARUKARAmAAAAAJ4HmxEyMzkwMTQyNzgwrfaHFtNtQ8J6comVaEDvobzvcNGORq8r60a_kUrsLmqezCSHq1aAY1MLf3SXq5gzxCoCh9eM",
+      "content_html": "",
+      "description": "☕ 早咖啡 Day 4，精彩继续！ 当 AI 加速走向真实生产环境，支撑它运行的底层技术又在发生怎样的变化？ re:Invent 第四天，Technical Innovations Keynote 带来了不少硬核技术创新：Amazon Trainium 4 的 CPTC 量化技术让 4-bit 有效精度达到 98%，数据中心交付周期从约 30 个月缩短至约 12 个月，Amazon EBS 让存储按照实际使用容量计费。 从 Agent 行动前的安全检测，到“Tasks, not Tokens”的 AI 效率与成本衡量理念，技术创新正在从追求单项性能突破，走向对实际任务效率、安全与成本的综合优化。 走出 Keynote 会场，六家中国企业亮相大中华区展台，霸王茶姬更是让中国茶香飘进了全球科技盛会！逛着逛着就能上堂技术课，行业展区摇身一变成为科技主题机场，还有身穿金色战袍、笑容灿烂的开发者们。硬核技术之外，re:Invent 还有如此鲜活、有趣的一面！ ☕ 四天，四杯早咖啡，感谢一路相伴！本次《早咖啡》迎来收官，现场的精彩值得回味，技术的未来仍待探索。更多大会高光与深度解读，敬请关注 InfoQ 后续报道！ #早咖啡 #reInvent2026 #亚马逊云科技 #AIAgent #全球开发者 #科技前沿 #InfoQ",
+      "body_text": "☕ 早咖啡 Day 4，精彩继续！ 当 AI 加速走向真实生产环境，支撑它运行的底层技术又在发生怎样的变化？ re:Invent 第四天，Technical Innovations Keynote 带来了不少硬核技术创新：Amazon Trainium 4 的 CPTC 量化技术让 4-bit 有效精度达到 98%，数据中心交付周期从约 30 个月缩短至约 12 个月，Amazon EBS 让存储按照实际使用容量计费。 从 Agent 行动前的安全检测，到“Tasks, not Tokens”的 AI 效率与成本衡量理念，技术创新正在从追求单项性能突破，走向对实际任务效率、安全与成本的综合优化。 走出 Keynote 会场，六家中国企业亮相大中华区展台，霸王茶姬更是让中国茶香飘进了全球科技盛会！逛着逛着就能上堂技术课，行业展区摇身一变成为科技主题机场，还有身穿金色战袍、笑容灿烂的开发者们。硬核技术之外，re:Invent 还有如此鲜活、有趣的一面！ ☕ 四天，四杯早咖啡，感谢一路相伴！本次《早咖啡》迎来收官，现场的精彩值得回味，技术的未来仍待探索。更多大会高光与深度解读，敬请关注 InfoQ 后续报道！ #早咖啡 #reInvent2026 #亚马逊云科技 #AIAgent #全球开发者 #科技前沿 #InfoQ",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_png/hLLZnAbUwNhHNVickrXvXict2cqWkMMoGORn4hGtNw3Bqfib4cnicryfhHHCTnXd9FXFibxFfU4QKjL5ATYWnVXWHaxeZmaxJ6llKVwmWuPMIwBI/0?wx_fmt=png",
+      "date_modified": "2026-12-04T01:15:06Z",
+      "date_published": "2026-12-04T01:15:06Z",
+      "summary": "re:Invent 第四天 Technical Innovations Keynote 发布多项底层技术更新：Amazon Trainium 4 的 CPTC 量化技术让 4-bit 有效精度达到 98%，数据中心交付周期从约 30 个月缩短至约 12 个月，Amazon EBS 改为按实际使用容量计费。大会同时提出“Tasks, not Tokens”的 AI 效率与成本衡量理念，强调对任务效率、安全与成本的综合优化。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "8c148754641b31e6e69c829a638038d7768bb9d1cf8f95da81f6912571c1ead7",
+        "generated_at": "2026-12-04T01:34:09.817658Z"
+      }
+    },
+    {
       "id": "247c721d74ab09adb2f663f0f3e6cb7798f72ab566a00a7c06a0e6a107bb5538",
       "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
       "url": "https://i.hhbboo.com/go/V50hVUuL-4wBARUKBBAmAAAAAJ4HmvYyMzkwMTQyNzgw61OAXI1Y963gq8BjhB07WbxeSyoPuR90wcveFpl_T24jXHHK1nGh8-BbmyddcekVsBh6MpVY",
