@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:54:54.703028Z",
+  "generatedAt": "2026-12-06T12:14:22.723742Z",
   "model": "deepseek-flash",
   "promptVersion": "full-body-v1",
   "basis": "full_body",
@@ -11,11 +11,11 @@
   "pendingAfterRun": 0,
   "pendingBeforeRun": 5,
   "skippedCurrent": 0,
-  "skippedShort": 1,
-  "skippedKnown": 4730,
+  "skippedShort": 0,
+  "skippedKnown": 4736,
   "rateLimited": false,
   "usage": {
-    "inputTokens": 28129,
-    "outputTokens": 513
+    "inputTokens": 13776,
+    "outputTokens": 533
   }
 }
