@@ -4,6 +4,38 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "6af3dbd997372f76ffad75bf6971533c26b74dde9d503d80cdec4225efd8e923",
+      "title": "M4发布后IO首秀：复盘M3失利，说“国内最好”的M4其实才50分",
+      "url": "https://i.hhbboo.com/go/uyBaMIzBKFkBARUKARAmAAAAAIX1_r4zMjI1OTY0NDkxDFS3P3CQZB-tVNmjfqkRKemrJ9UgYmQaP06fVAisXa930B4IBx5PtAaCxIvUHa9tK9mJjs7M",
+      "content_html": "",
+      "description": "M4刚发完，IO出来做了次公开分享。 这是在新模型发布后他的首次公开亮相，分享开头，IO将过去一年的研发历程比作是“短剧”： 从年初率先推出智能体模型，到研发遭遇重重挑战，再到几天前发布“目前可能是国内最好”的M4模型，重新站回开源与国内前沿，过程跌宕起伏。 复盘M3失利 IO的复盘其实挺朴素，归根结底就一个原因：公司没有真正把大模型当成全公司的事情来做。 他表示，在做M3的时候，实际上只有公司里的一个部门在做相关研发。但后来内部意识到，MiniMax既然是一家大模型公司，就不能只靠一个部门，而应该让整个公司围绕大模型这个目标运转。 这也让他重新理解了一个当时很流行的概念：Founder Mode（创始人模式） 在IO看来，真正的Founder Mode，不是创始人一个人的模式，而是整个公司都围绕同一个目标行动，让所有人朝着同一个方向发力。 揭秘M4突破 尽管外界对M4评价颇高，但IO坦言，在内部评估中M4目前只做到“50分”，仍处于非常早期的阶段。这“50分”的成绩背后，依托于三大核心动作： 第一是重做AI原生基础设施。从集群、沙盒系统到存储系统，公司投入了大量精力，搭建能够支撑大模型研发和业务应用的底层基建。 第二是算力和模型的整体设计。在基础设施完善后，内部进一步整合算力资源，尝试在国内有限的算力条件下，训练更大规模的模型。 第三是强化学习。过去两个月，团队搭建了大规模强化学习系统，在2.7T的Base模型上训练了20多个专家模型，再通过机制将它们整合起来。 IO透露，目前这套强化学习系统仅动用了公司总算力的20%，效果远未触及天花板，下一版本计划将这一算力占比提升至50%。 在他看来，AI之路依然漫长，M4的“50分”只是模型持续进化的一个小起点，还有很大提升空间。",
+      "body_text": "M4刚发完，IO出来做了次公开分享。 这是在新模型发布后他的首次公开亮相，分享开头，IO将过去一年的研发历程比作是“短剧”： 从年初率先推出智能体模型，到研发遭遇重重挑战，再到几天前发布“目前可能是国内最好”的M4模型，重新站回开源与国内前沿，过程跌宕起伏。 复盘M3失利 IO的复盘其实挺朴素，归根结底就一个原因：公司没有真正把大模型当成全公司的事情来做。 他表示，在做M3的时候，实际上只有公司里的一个部门在做相关研发。但后来内部意识到，MiniMax既然是一家大模型公司，就不能只靠一个部门，而应该让整个公司围绕大模型这个目标运转。 这也让他重新理解了一个当时很流行的概念：Founder Mode（创始人模式） 在IO看来，真正的Founder Mode，不是创始人一个人的模式，而是整个公司都围绕同一个目标行动，让所有人朝着同一个方向发力。 揭秘M4突破 尽管外界对M4评价颇高，但IO坦言，在内部评估中M4目前只做到“50分”，仍处于非常早期的阶段。这“50分”的成绩背后，依托于三大核心动作： 第一是重做AI原生基础设施。从集群、沙盒系统到存储系统，公司投入了大量精力，搭建能够支撑大模型研发和业务应用的底层基建。 第二是算力和模型的整体设计。在基础设施完善后，内部进一步整合算力资源，尝试在国内有限的算力条件下，训练更大规模的模型。 第三是强化学习。过去两个月，团队搭建了大规模强化学习系统，在2.7T的Base模型上训练了20多个专家模型，再通过机制将它们整合起来。 IO透露，目前这套强化学习系统仅动用了公司总算力的20%，效果远未触及天花板，下一版本计划将这一算力占比提升至50%。 在他看来，AI之路依然漫长，M4的“50分”只是模型持续进化的一个小起点，还有很大提升空间。",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_jpg/MC1nFvXS8MianpGslzicOCyWNPiavwaAeIgUDyW1C2JShu8iazEwwtTQib0JVePlKBxAWKVhGJ1YbuSGbWb9AiaB5MSClUaRdialgO2hhghfTVksks/640?wx_fmt=jpeg",
+      "date_modified": "2026-12-06T06:34:49Z",
+      "date_published": "2026-12-06T06:34:49Z",
+      "summary": "MiniMax发布M4后，IO首次公开分享，称内部评估M4仅50分，仍处早期。复盘M3失利时他指出，当时只有公司一个部门做研发，未把大模型当成全公司的事。M4的突破依托重做AI原生基础设施、算力与模型整体设计、强化学习三大动作，目前强化学习仅用公司20%算力，下个版本计划提至50%。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "4621ad4303927a69d99750490a6756b5c40e5316bf14a43ce77782bf16b71537",
+        "generated_at": "2026-12-06T09:35:07.981295Z"
+      }
+    },
+    {
+      "id": "14f74563d80f6a3842558574336cab8f9642b0a3accdf01c8a2a02ee64d2736a",
+      "title": "M4发布后IO首秀",
+      "url": "https://i.hhbboo.com/go/v65domgz_NgBARUKARAmAAAAAIX1_rkzMjI1OTY0NDkxtN52JJTFwG9aVNASbNiSmul6HtnhpItL6WWW4phz7MZYrFJoCt2MdMDkGGHOhWMJ2U5CbG7a",
+      "content_html": "",
+      "description": "M4发布后IO首秀， 谈M3为什么没有做好 认为M4可能是国内目前最好的模型 #大厂 #MiniMax #技术",
+      "body_text": "M4发布后IO首秀， 谈M3为什么没有做好 认为M4可能是国内目前最好的模型 #大厂 #MiniMax #技术",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_jpg/MC1nFvXS8MiaWiavPfcFI7z3spujwPHIz5xUP1x337neRCAwqicD5zoiborATN6oZ0mYliasSMN1zAAEtnLOgQoBEBvdgu1Bv3Ta0pT17umYDgE0/0?wx_fmt=webp",
+      "date_modified": "2026-12-06T06:01:57Z",
+      "date_published": "2026-12-06T06:01:57Z"
+    },
+    {
       "id": "83d0853c6c6e3c8345016a61a261425bbb3d8b467c71b97fc8edbe99ce89cc8d",
       "title": "Vogue“扶贫中”编辑致歉，本人已离职",
       "url": "https://i.hhbboo.com/go/IDqv6rGeofkBARUKARAmAAAAAIX1_rAzMjI1OTY0NDkxa2WKTPEYnqWaAvBfNgOyXOnUmgfGZk3Q8-tAdblmhtA26MpEcDVn9596cjWJWsWS5MKPhD3B",
