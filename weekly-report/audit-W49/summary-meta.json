@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-06T11:54:54.703028Z",
+  "model": "deepseek-flash",
+  "promptVersion": "full-body-v1",
+  "basis": "full_body",
+  "mode": "new_articles_only",
+  "completed": 5,
+  "failed": 0,
+  "errors": [],
+  "status": "success",
+  "pendingAfterRun": 0,
+  "pendingBeforeRun": 5,
+  "skippedCurrent": 0,
+  "skippedShort": 1,
+  "skippedKnown": 4730,
+  "rateLimited": false,
+  "usage": {
+    "inputTokens": 28129,
+    "outputTokens": 513
+  }
+}

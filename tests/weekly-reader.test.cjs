@@ -5,7 +5,7 @@ const path=require('node:path');
 const vm=require('node:vm');
 const root=path.join(__dirname,'..');
 function setup(){
-  const select={value:'48',addEventListener(){}};
+  const select={value:'49',addEventListener(){}};
   const content={innerHTML:'',setAttribute(){},removeAttribute(){}};
   const shadow={innerHTML:'',querySelector:s=>s==='select'?select:content,addEventListener(){}};
   const context={URL,window:{},document:{getElementById(){return null}},HTMLElement:class{attachShadow(){this.shadowRoot=shadow;}},customElements:{define(_,C){this.C=C}}};
@@ -38,7 +38,7 @@ test('rapid switches only render the last selection, without older autoload',asy
 });
 test('failed load is retryable and latest issue has no newer link',async()=>{
  const {element,content}=setup();element.issueData=async()=>{throw new Error('offline')};await element.load();assert(content.innerHTML.includes('data-retry'));assert.equal(element.loaded,null);
- element.issueData=async()=>({...data,week:'2026 W48',range:'11.23 — 11.29'});await element.load();assert(content.innerHTML.includes('已是最新一期'));assert(content.innerHTML.includes('data-week-target="47"'));assert(!content.innerHTML.includes('data-week-target="49"'));
+ element.issueData=async()=>({...data,week:'2026 W49',range:'11.30 — 12.06'});await element.load();assert(content.innerHTML.includes('已是最新一期'));assert(content.innerHTML.includes('data-week-target="48"'));assert(!content.innerHTML.includes('data-week-target="50"'));
 });
 test('primary text colors exceed 4.5:1 on their reading backgrounds',()=>{
  const luminance=hex=>{const rgb=hex.match(/\w\w/g).map(h=>parseInt(h,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return rgb.reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0)};
@@ -50,7 +50,7 @@ test('W43 matches JSON and keeps its evidence gaps in the archive',()=>{
  const {element,context}=setup();
  vm.runInContext(fs.readFileSync(path.join(root,'weekly-report/data-W43.js'),'utf8'),context);
  assert.equal(JSON.stringify(context.window.REPORT_DATA),JSON.stringify(d));
- assert.equal(element.issues[5][0],'43');
+ assert(element.issues.some(([week]) => week === '43'));
  const html=element.issueMarkup(d,true);
  for(const t of ['10月19日','10月25日','2026/10/26','素材覆盖与证据边界','无正文','对快手雇主品牌的建议'])assert(html.includes(t),t);
  assert(!html.includes('来源待核实'));
@@ -62,7 +62,7 @@ test('W44 stays archived and all source dates and URLs trace to its fixed audit'
  const {element,context,content,select}=setup();
  vm.runInContext(fs.readFileSync(path.join(root,'weekly-report/data-W44.js'),'utf8'),context);
  assert.equal(JSON.stringify(context.window.REPORT_DATA),JSON.stringify(d));
- assert.equal(element.issues[4][0],'44');
+ assert(element.issues.some(([week]) => week === '44'));
  const html=element.issueMarkup(d,true);
  for(const t of ['10月26日','11月1日','2026/11/02','PGM人才计划2.0','快照无正文','组织支持','上线','四个大体积媒体快照读取失败'])assert(html.includes(t),t);
  const byURL=new Map(audit.articles.map(a=>[a.url,a]));
@@ -91,7 +91,7 @@ test('W45 stays archived between W46 and W44 and traces every reference to the f
  const {element,context,content,select}=setup();
  vm.runInContext(fs.readFileSync(path.join(root,'weekly-report/data-W45.js'),'utf8'),context);
  assert.equal(JSON.stringify(context.window.REPORT_DATA),JSON.stringify(d));
- assert.equal(element.issues[3][0],'45');
+ assert(element.issues.some(([week]) => week === '45'));
  const byURL=new Map(audit.articles.map(a=>[a.url,a]));
  const refs=[...d.headlines,...Object.values(d.industry.sections).flatMap(s=>s.sources),...d.companies.flatMap(c=>Object.values(c.sections).flatMap(s=>s.sources))];
  for(const ref of refs){
@@ -118,15 +118,15 @@ test('W45 stays archived between W46 and W44 and traces every reference to the f
  assert(fs.readFileSync(path.join(root,'weekly-report/index.html'),'utf8').includes('../index.html?view=weekly'));
 });
 
-test('W48 opens by default and W46 links to both neighboring issues', async () => {
+test('W49 opens by default and W46 links to both neighboring issues', async () => {
   const {element, context, content, select} = setup();
-  const weeks = ['48', '47', '46', '45'];
+  const weeks = ['49', '48', '47', '46', '45'];
   const reports = new Map(weeks.map(week => [
     week, JSON.parse(fs.readFileSync(path.join(root, `weekly-report/data-W${week}.json`), 'utf8'))
   ]));
-  assert.deepEqual(Array.from(element.issues.slice(0, 4), ([week]) => week), weeks);
+  assert.deepEqual(Array.from(element.issues.slice(0, weeks.length), ([week]) => week), weeks);
   element.issueData = async week => reports.get(week);
-  for (const [week, previous, next] of [['48', '47', null], ['47', '46', '48'], ['46', '45', '47'], ['45', '44', '46']]) {
+  for (const [week, previous, next] of [['49', '48', null], ['48', '47', '49'], ['47', '46', '48'], ['46', '45', '47'], ['45', '44', '46']]) {
     select.value = week;
     await element.load();
     assert(content.innerHTML.includes(`data-week="${week}"`));
@@ -170,4 +170,51 @@ test('W48 opens by default and W46 links to both neighboring issues', async () =
       assert(markdown.includes(`(${ref.url})`));
     }
   }
+});
+
+test('W49 preserves capture provenance, verified citations and both cache versions', () => {
+  const dir = path.join(root, 'weekly-report');
+  const json = file => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+  const report = json('data-W49.json');
+  const audit = json('audit-W49/articles.json');
+  const coverage = json('audit-W49/coverage.json');
+  const {element, context} = setup();
+  assert.equal(element.issues[0][0], '49');
+  const html = element.issueMarkup(report, true);
+  for (const label of ['11月30日','12月6日','跨端移植','对快手雇主品牌的建议']) assert(html.includes(label), label);
+  vm.runInContext(fs.readFileSync(path.join(dir, 'data-W49.js'), 'utf8'), context);
+  assert.equal(JSON.stringify(context.window.REPORT_DATA), JSON.stringify(report));
+  assert.equal(report.provenance.periodStart, '2026-11-30T00:00:00+08:00');
+  assert.equal(report.provenance.periodEndExclusive, '2026-12-06T20:00:00+08:00');
+  assert(new Date(report.provenance.snapshotGeneratedAt) <= new Date(report.provenance.periodEndExclusive));
+  assert.equal(audit.articles.length, report.provenance.rawArticleCount);
+  assert.equal(new Set(audit.articles.map(a=>a.capture_id)).size, report.provenance.captureIdCount);
+  assert.equal(new Set(audit.articles.filter(a=>a.summary_basis==='full_body').map(a=>a.capture_id)).size, report.provenance.fullBodySummaryIdCount);
+  const originals = audit.articles.filter(a => a.decision !== 'mirror');
+  assert.equal(originals.length, report.provenance.articleCount);
+  assert.equal(new Set(originals.map(a=>a.canonical_identity)).size, originals.length);
+  assert.equal(coverage.reduce((n,f)=>n+f.periodCount,0), audit.articles.length);
+  assert.equal(coverage.reduce((n,f)=>n+f.uniqueCount,0), originals.length);
+  for (const a of audit.articles) {
+    assert(Date.parse(a.published_at) >= Date.parse(report.provenance.periodStart));
+    assert(Date.parse(a.published_at) < Date.parse(report.provenance.periodEndExclusive));
+    if (a.decision === 'mirror') {
+      const original = audit.articles[a.original_index];
+      assert.equal(a.canonical_identity, original.canonical_identity);
+      assert.notEqual(original.decision, 'mirror');
+    }
+  }
+  const refs = [...report.headlines, ...Object.values(report.industry.sections).flatMap(s=>s.sources),
+    ...report.companies.flatMap(c=>Object.values(c.sections).flatMap(s=>s.sources))];
+  const markdown = fs.readFileSync(path.join(dir, '2026-W49.md'), 'utf8');
+  const byUrl = new Map(audit.citations.map(c=>[c.url,c]));
+  for (const ref of refs) {
+    assert.equal(new URL(ref.url).protocol,'https:');
+    assert(markdown.includes(`(${ref.url})`), ref.url);
+    const refAudit = byUrl.get(ref.url);
+    assert(refAudit?.basis, ref.url);
+    if (refAudit.capture_id) assert(audit.articles.some(a=>a.capture_id===refAudit.capture_id));
+  }
+  assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('weekly-report/embedded.js?v=20261206-w49'));
+  assert(fs.readFileSync(path.join(dir,'embedded.js'),'utf8').includes('?v=20261206-w49'));
 });
