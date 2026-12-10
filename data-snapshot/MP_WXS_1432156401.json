@@ -4,6 +4,48 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "46640e4632ab923d7399495f634ad6229526e112af17db884f8ac9e8d8e07e78",
+      "title": "Claude又解出数学难题了？",
+      "url": "https://i.hhbboo.com/go/o2ej6ymy6TgBARUKARAmAAAAAJ5SzNAxNDMyMTU2NDAxanom4ImAMCegl4cAu4ZxF2dTZxG45FHR9K4OPXOb8n40b23HgsQLXqQYbK4aeDlLkQguyKCa",
+      "content_html": "",
+      "description": "上个月，一位数学家借助 Claude 给出了黎曼猜想的证明。不到三周，他又发了一份清单，里面有 abc 猜想。 &nbsp; 这位数学家叫 Levent Alpöge，在 Anthropic 工作。12月8日，他说自己和一位暂未具名的同事在研究中大量用了 Claude，并列出了八项主张。除了数域上的 abc 猜想，清单还涉及 Vojta 猜想、有效 Mordell 问题，也包括一个候选概念和若干推论。 &nbsp; 他随帖发了一个压缩包，里面有41份 Lean 文件。逐份整理这批材料的人发现，每份都写明了要证明什么，到了该写证明的地方，却都留着同一个词，sorry。 &nbsp; Lean 可以让计算机检查数学证明，sorry 的意思是“这里的证明先留空”。 &nbsp; 上一次，Lean 和 Mathlib 团队拿到了完整的证明代码，先核对命题是不是黎曼猜想本身，再用多个检查器验证推理。这一次，公开的文件只能让人看到他们声称证明了什么。 &nbsp; Alpöge 说，他们这次花力气找的是一个“合适的定义”。 &nbsp; 平时我们把一道写好的题交给 AI，让它往下推。做数学研究，有时光是想清楚该怎么定义研究对象，就得花很大力气。Claude 有没有参与找到这个定义，原帖还没交代。 &nbsp; 那为什么最近的数学新闻里，Lean 频频出现？ &nbsp; 一个变化是，研究团队已经能让多个 AI 分头把证明写成代码，再交给 Lean 检查。Anthropic 今年做过两次实验，把已有的费马大定理证明写成计算机能检查的代码。第一次花了 11 天，第二次换了一套做法，让1000 个 AI 智能体一起做，用了约30小时。 &nbsp; 参与过黎曼猜想核验的 MIT 数学家 Andrew Sutherland 在接受《科学美国人》采访时说，清单里有几项如果得到证明，有望跻身当年最重要的十项数学成果。 &nbsp; 但其实 abc 猜想就经历过一场持续多年的证明争议。 &nbsp; 2012年，望月新一公开了一系列论文，称可以由此推出 abc 猜想。2018年，数学家 Peter Scholze 和 Jakob Stix 发表报告，认为论证存在严重缺口。望月不同意。2021年，论文正式发表，争议仍未结束。 &nbsp; 而这一次，完整证明还没公开，让子弹再飞一会儿吧。 #Claude #数学 #人工智能 文案、制图｜张洪雷 编辑｜华思雨",
+      "body_text": "上个月，一位数学家借助 Claude 给出了黎曼猜想的证明。不到三周，他又发了一份清单，里面有 abc 猜想。 &nbsp; 这位数学家叫 Levent Alpöge，在 Anthropic 工作。12月8日，他说自己和一位暂未具名的同事在研究中大量用了 Claude，并列出了八项主张。除了数域上的 abc 猜想，清单还涉及 Vojta 猜想、有效 Mordell 问题，也包括一个候选概念和若干推论。 &nbsp; 他随帖发了一个压缩包，里面有41份 Lean 文件。逐份整理这批材料的人发现，每份都写明了要证明什么，到了该写证明的地方，却都留着同一个词，sorry。 &nbsp; Lean 可以让计算机检查数学证明，sorry 的意思是“这里的证明先留空”。 &nbsp; 上一次，Lean 和 Mathlib 团队拿到了完整的证明代码，先核对命题是不是黎曼猜想本身，再用多个检查器验证推理。这一次，公开的文件只能让人看到他们声称证明了什么。 &nbsp; Alpöge 说，他们这次花力气找的是一个“合适的定义”。 &nbsp; 平时我们把一道写好的题交给 AI，让它往下推。做数学研究，有时光是想清楚该怎么定义研究对象，就得花很大力气。Claude 有没有参与找到这个定义，原帖还没交代。 &nbsp; 那为什么最近的数学新闻里，Lean 频频出现？ &nbsp; 一个变化是，研究团队已经能让多个 AI 分头把证明写成代码，再交给 Lean 检查。Anthropic 今年做过两次实验，把已有的费马大定理证明写成计算机能检查的代码。第一次花了 11 天，第二次换了一套做法，让1000 个 AI 智能体一起做，用了约30小时。 &nbsp; 参与过黎曼猜想核验的 MIT 数学家 Andrew Sutherland 在接受《科学美国人》采访时说，清单里有几项如果得到证明，有望跻身当年最重要的十项数学成果。 &nbsp; 但其实 abc 猜想就经历过一场持续多年的证明争议。 &nbsp; 2012年，望月新一公开了一系列论文，称可以由此推出 abc 猜想。2018年，数学家 Peter Scholze 和 Jakob Stix 发表报告，认为论证存在严重缺口。望月不同意。2021年，论文正式发表，争议仍未结束。 &nbsp; 而这一次，完整证明还没公开，让子弹再飞一会儿吧。 #Claude #数学 #人工智能 文案、制图｜张洪雷 编辑｜华思雨",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_png/87nD5Qvn8kKXdhh3knczj2WzlXPY6yH33Pmd9NVLZw4tiaOjkkPjXwtQSMbxsbaLqCFiaN5N4pBxQxezLzQdpT0iaRhElS7U5gQWusM1p4CLNw/0?wx_fmt=png&from=appmsg",
+      "date_modified": "2026-12-10T12:00:00Z",
+      "date_published": "2026-12-10T12:00:00Z",
+      "summary": "Anthropic 的 Levent Alpöge 称借助 Claude 研究 abc 猜想等八项数学主张，但公开的 41 份 Lean 文件在证明处均留空（sorry），只能看到声称的命题。此前 Anthropic 曾用 1000 个 AI 智能体约 30 小时将费马大定理证明写成可检查代码；MIT 数学家 Andrew Sutherland 评价清单中数项若获证或跻身年度最重要十项成果。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "3f8ba18a2515810f970e43c5a373a80971e1b35f00d5943166b5be6fd28db373",
+        "generated_at": "2026-12-10T12:13:47.022400Z"
+      }
+    },
+    {
+      "id": "e359d70f8e9283ef0d0a31b8b758f974c418e7478941fac99516593affe13f42",
+      "title": "硅谷AI大厂开出百万年薪抓内鬼",
+      "url": "https://i.hhbboo.com/go/JvAux1XA1pYBARUKARAmAAAAAJ5SxlQxNDMyMTU2NDAxzHE4alnMF-BtsO-YaSMf5WcUX1oCVMcY5gYlOKIV_T6sy-SXba88gL-ciyy9Xy5ouWsQfmwh",
+      "content_html": "",
+      "description": "现在的AI竞赛已经快进到全员《谍影重重》的阶段了。 &nbsp; 为了防止核心机密被盗，OpenAI、Anthropic和英伟达都在疯狂扩招“抓内鬼”的团队，开出的年薪普遍在20万到50万美元之间。 &nbsp; 招聘规模扩张得相当快。 &nbsp; 2024年，Anthropic只招聘了9名反间谍相关人员，2025年增加至14名，今年以来已经招了33名；OpenAI的这一数字也从去年的9名增长至今年的22名，英伟达今年则招聘了16名。在此之前，前美国国安局（NSA）局长和前中情局（CIA）副局长，就已经分别坐进了OpenAI的董事会和Anthropic的顾问团。 &nbsp; 一位美国特勤局前特工告诉路透社，AI公司已经吸纳了大量来自政府部门的安全人才，但具备相关经验的人依然供不应求。 &nbsp; 大厂这么焦虑，主要也是最近后院起火的姿势过于奇葩。 &nbsp; 一个月前，OpenAI刚有个工程师因为在公司会议室里偷偷装窃听器被抓，美国司法部指控他一直在跟某位沙特王室成员暗中通气；英伟达CEO黄仁勋深陷桃色丑闻，美情报部门甚至不得不介入调查，虽然中方否认了指控，但美国情报部门高度怀疑女方是间谍。 前FBI特工透露，现在搞商业渗透不是直接要机密文件，都是从行业峰会、酒局、甚至是约会软件（比如Tinder）上开始的。 &nbsp; 一旦你发现新认识的对象进展神速、老爱打听公司敏感业务、还鼓励你保守秘密，那多半就是遇上高端局了。当安全部门发现异常时，老板可能已经对对方产生了足够深的信任，根本听不进去任何警告。 &nbsp; 毕竟保镖防得住刺客，防不住老板恋爱脑。 &nbsp; 除了大厂在拼命自保，美国政府在背后的动作也越来越激进。今年9月，美国中央情报局副局长还公开表示，美国正在扩大针对中国的情报活动，目标就包括AI、生物技术和芯片领域的企业。 &nbsp; 据美媒爆料，五角大楼不仅组建了“经济防御部门”，还计划派特工伪装成“企业高管”去打经济战，甚至在秘密组建精英机构，专门去破坏那些可能威胁美国军事优势的外国技术项目（五角大楼对此予以否认）。 &nbsp; 科技竞争的手段在不断翻新，但收买和策反这门生意，从来没有过时。 &nbsp; #硅谷 #薪资 #人工智能 #商业 文案、制图｜管若潼 编辑｜华思雨",
+      "body_text": "现在的AI竞赛已经快进到全员《谍影重重》的阶段了。 &nbsp; 为了防止核心机密被盗，OpenAI、Anthropic和英伟达都在疯狂扩招“抓内鬼”的团队，开出的年薪普遍在20万到50万美元之间。 &nbsp; 招聘规模扩张得相当快。 &nbsp; 2024年，Anthropic只招聘了9名反间谍相关人员，2025年增加至14名，今年以来已经招了33名；OpenAI的这一数字也从去年的9名增长至今年的22名，英伟达今年则招聘了16名。在此之前，前美国国安局（NSA）局长和前中情局（CIA）副局长，就已经分别坐进了OpenAI的董事会和Anthropic的顾问团。 &nbsp; 一位美国特勤局前特工告诉路透社，AI公司已经吸纳了大量来自政府部门的安全人才，但具备相关经验的人依然供不应求。 &nbsp; 大厂这么焦虑，主要也是最近后院起火的姿势过于奇葩。 &nbsp; 一个月前，OpenAI刚有个工程师因为在公司会议室里偷偷装窃听器被抓，美国司法部指控他一直在跟某位沙特王室成员暗中通气；英伟达CEO黄仁勋深陷桃色丑闻，美情报部门甚至不得不介入调查，虽然中方否认了指控，但美国情报部门高度怀疑女方是间谍。 前FBI特工透露，现在搞商业渗透不是直接要机密文件，都是从行业峰会、酒局、甚至是约会软件（比如Tinder）上开始的。 &nbsp; 一旦你发现新认识的对象进展神速、老爱打听公司敏感业务、还鼓励你保守秘密，那多半就是遇上高端局了。当安全部门发现异常时，老板可能已经对对方产生了足够深的信任，根本听不进去任何警告。 &nbsp; 毕竟保镖防得住刺客，防不住老板恋爱脑。 &nbsp; 除了大厂在拼命自保，美国政府在背后的动作也越来越激进。今年9月，美国中央情报局副局长还公开表示，美国正在扩大针对中国的情报活动，目标就包括AI、生物技术和芯片领域的企业。 &nbsp; 据美媒爆料，五角大楼不仅组建了“经济防御部门”，还计划派特工伪装成“企业高管”去打经济战，甚至在秘密组建精英机构，专门去破坏那些可能威胁美国军事优势的外国技术项目（五角大楼对此予以否认）。 &nbsp; 科技竞争的手段在不断翻新，但收买和策反这门生意，从来没有过时。 &nbsp; #硅谷 #薪资 #人工智能 #商业 文案、制图｜管若潼 编辑｜华思雨",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/sz_mmbiz_png/87nD5Qvn8kIcpSHls8VCRN3cmDTuzbvibqehRVSltsGYMTbH9kibrqNVCKVKeg6C6j7TIkcKSMgpdZ1YRGQs0kXrGVDukRxVt1h6yPjjtjRHU/0?wx_fmt=png&from=appmsg",
+      "date_modified": "2026-12-10T12:00:00Z",
+      "date_published": "2026-12-10T12:00:00Z",
+      "summary": "为防核心机密被盗，OpenAI、Anthropic和英伟达正扩招反间谍团队，年薪20万至50万美元。Anthropic相关招聘从2024年9人增至今年33人，OpenAI从9人增至22人，英伟达今年招16人。前FBI特工称商业渗透常从峰会、酒局和约会软件开始；中情局副局长9月称美正扩大针对中国AI、生物技术和芯片领域的情报活动。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "2fb2c68cb0a50514a820efe216d5dd95356f57bcb0a6e9bce371e69b982b7c01",
+        "generated_at": "2026-12-10T12:13:47.022400Z"
+      }
+    },
+    {
       "id": "f961d0c027815da63de21496f57da37f0e9490840b0877b4eed31f27ca19d034",
       "title": "别总想着弯道超车了",
       "url": "https://i.hhbboo.com/go/MO1s2XDkydUBARUKARAmAAAAAJ5SzMkxNDMyMTU2NDAxyTIoZHEy_GErO9NCyDuyX2d-gqApMJ-8jnH6J7zztpNl3U0A8m2hUHagxnmPDpIgdgmAtZU5",
