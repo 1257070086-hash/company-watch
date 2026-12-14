@@ -24,3 +24,9 @@ test('recruiting content separated from employee stories',()=>{
 test('every calendar event points to an observation source',()=>{
   for(const e of seed.events)assert(seed.companies[e.company].ids.includes(e.id));
 });
+
+test('recruiting accounts publish events, guidance and technical stories separately',()=>{
+ for(const [title,t] of [['AI产品同学看过来！字节校园开放麦报名启动','校园活动'],['一篇笔记读懂字节跳动采购岗！','求职指导'],[a.title,'技术品牌'],['校招岗位热招','招聘招募']]){
+   assert.equal(w.classify({authorName:'字节跳动招聘',title}),t);
+ }
+});

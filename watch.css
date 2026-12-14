@@ -48,29 +48,6 @@
 #timeline-count{scroll-margin-top:100px;flex-wrap:wrap;margin:14px 0;gap:9px}
 #timeline-count>span{margin-left:auto;font-size:13px}
 #timeline-count .wa{border-radius:18px;padding:5px 12px;background:white;text-shadow:none}
-.wscroll{overflow-x:auto;max-width:100%;scrollbar-width:thin}
-.wboard table{border-collapse:separate;border-spacing:4px;min-width:100%;width:max-content;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}
-.wboard th,.wboard td{padding:8px;border-radius:8px;min-width:82px}
-.wboard th{color:#4d657c;font-weight:550}
-.wboard th:first-child{position:sticky;left:0;background:#f4f7fb;z-index:1}
-.wboard td{background:rgba(122,179,235,var(--heat,.08));color:#63758b}
-.wboard td .wa{display:block;width:100%;font-size:15px;font-weight:600;text-align:center;color:#153e68;padding:6px}
-.wboard td small{display:block;font-size:12px;font-weight:400}
-#wyear td{width:105px;max-width:105px}
-#wyear td small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.wchanges,.whalves{display:grid;grid-template-columns:repeat(auto-fit,minmax(156px,1fr));gap:12px}
-.wchanges>div{background:#f1f6fa;border-radius:12px;padding:15px}
-.wchanges p{margin:6px 0}
-.whalves{grid-template-columns:1fr 1fr;gap:24px}
-.wa[data-case],.wtabs button{display:inline-block;border:1px solid var(--ws);border-radius:9px;padding:7px 12px;margin:4px 5px 4px 0}
-.wtabs button[aria-pressed=true]{background:#275d93;color:#fff;border-color:#275d93}
-.wtools{justify-content:flex-start;margin:16px 0;flex-wrap:wrap}
-.wmonth{min-width:820px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-.wmonth>b{text-align:center;color:#47617b}
-.wmonth>div{border-radius:9px;padding:8px;min-height:100px;background:#eef4fa}
-.wmonth .current{outline:1px solid #357ac1;outline-offset:-1px}
-.wa[data-event]{width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;padding:3px 0}
-.wboard footer{border-top:1px solid var(--ws);padding-top:14px;margin-top:24px;color:var(--wm);font-size:13px}
 .wmodal{margin:auto;max-height:85dvh;width:min(700px,94vw);padding:0 22px 22px}
 .wmodal::backdrop{background:#12263d70;backdrop-filter:blur(6px)}
 .wmodal>header{position:sticky;top:0;background:white;padding:16px 0;font-size:16px;z-index:1}
@@ -95,3 +72,148 @@
  #timeline-count>span{font-size:11px}.wmodal .wside{overflow:visible}
 }
 @media(prefers-reduced-motion:reduce){.wside,.wpic img,.timeline-content{animation:none!important;transition:none!important;transform:none!important}}
+
+/* Both edges share the same responsive gutter, even on wide monitors. */
+.journal{--gutter:clamp(18px,2.6vw,54px);--nav-height:66px;--paper:rgba(255,255,255,.965)}
+.journal .main-layout,.journal .active-filters,.journal .segment-wrap,.journal #search-bar{max-width:none!important;margin-inline:auto!important;box-sizing:border-box}
+.journal .main-layout,.journal .active-filters{padding-inline:var(--gutter)!important;width:100%!important}
+.journal .segment-wrap,.journal #search-bar{width:calc(100% - var(--gutter) * 2)!important;padding-inline:0!important}
+.journal .topbar{display:flex;align-items:center;justify-content:flex-start;height:66px;padding:0 var(--gutter)!important;gap:24px;background:#fff!important;box-shadow:0 1px 4px #18385812}
+.journal .topbar-right{margin-left:auto;min-width:0;width:auto;flex:0 0 auto}
+.journal .topbar-logo{font-size:18px;font-weight:660;letter-spacing:0;white-space:nowrap}
+.journal .topbar-logo-dot{width:11px;height:11px;border-radius:4px;transform:rotate(45deg);background:#2766ad;box-shadow:3px -3px #97c7ec}
+.journal .topbar-tabs{padding:4px;background:#eff3f7;border-radius:12px;flex-shrink:0}
+.journal .topbar-tab{white-space:nowrap;line-height:1.55;padding:7px 16px;color:#536475}
+.journal .topbar-tab.active{color:#145795;font-weight:660}
+.journal .monitor-settings>summary{border-color:#dce3e9;padding:8px 12px;font-size:13px}
+.journal #weekly-status{display:none}
+.journal .segment-wrap{padding-top:19px!important;margin-bottom:10px}
+.journal #company-segment{flex-wrap:wrap;overflow:visible;gap:4px;padding:5px;border:1px solid #ffffff6b;background:#f6f9fce6!important;border-radius:14px;backdrop-filter:blur(16px)}
+.journal .seg-btn{color:#405672;border:0!important;min-height:34px;padding:7px 16px;font-size:14px;border-radius:9px;transition:background .15s,color .15s}
+.journal .seg-btn.active{color:#15558e;background:white;box-shadow:0 1px 6px #1f497022}
+.journal .seg-btn[data-company=行业资讯]{margin-left:auto}
+.journal #search-bar{padding:8px!important;background:#eaf2faab;border-radius:13px;margin-bottom:0}
+.journal .search-input,.journal .filter-select,.journal .filter-options>summary{font:inherit;font-size:13px;height:36px;min-height:36px;color:#344b60;padding-block:8px;border-color:#dbe4ed}
+.journal .filter-options>summary{line-height:18px}
+.journal .active-filters{padding-bottom:0;margin-top:8px;flex-wrap:wrap}
+.journal .active-filters [data-clear=company]{display:none}
+.journal .active-filters:not(:has([data-clear]:not([data-clear=company]))){display:none}
+.journal .segment-wrap,.journal #search-bar{position:relative;z-index:5}
+.journal #search-bar{z-index:6}
+.journal.weekly-view .segment-wrap,.journal.weekly-view #search-bar,.journal.weekly-view .active-filters{display:none!important}
+.journal .wframe{gap:clamp(18px,1.6vw,38px)}
+.journal .wframe.split{grid-template-columns:minmax(0,1fr) clamp(330px,29.5vw,530px)}
+.journal #timeline-count{font-variant-numeric:tabular-nums;margin:14px 0 16px;text-shadow:0 1px 5px #0a2035aa}
+.journal .timeline-date-group{margin:0 0 22px}
+.journal .timeline-date-group>.timeline-day{margin:0 0 12px;padding:7px 12px;background:#182f4b80;border:1px solid #ffffff33;position:sticky;top:74px;border-radius:10px;max-width:100%;flex-wrap:wrap}
+.journal .timeline-day .timeline-day-label{font-size:16px;font-weight:600}
+.journal .wframe .timeline-content{background:var(--paper);border-radius:15px;padding:18px 22px;box-shadow:0 5px 16px #132f4611}
+.journal .wrow{gap:22px}
+.journal .timeline-title{margin:7px 0;line-height:1.55;font-size:clamp(16px,1.08vw,19px);font-weight:640}
+.journal .art-meta{flex-wrap:wrap;gap:6px}
+.journal .wpic{width:clamp(135px,13.6vw,245px);aspect-ratio:2.05;background:linear-gradient(115deg,#eff4f9,#d9e5f0,#eff4f9);border:1px solid #edf1f5;border-radius:10px}
+.journal .wpic img{object-fit:contain;background:#f4f7fa}
+.journal .gallery .wpic{width:100%;aspect-ratio:2.35}
+.journal .timeline-source{margin-top:10px}
+.journal .wside{padding:clamp(18px,1.55vw,28px);max-height:none;position:static;overflow:visible;border-radius:18px;background:var(--paper)}
+.wside h2,.acct h3,.log h3{display:flex;align-items:center;gap:9px}
+.brand-mark{height:29px;width:29px;border-radius:8px;object-fit:cover;border:1px solid #dde6ef}
+.wside .reading-note{border-top:1px solid #e1e8ef;padding-top:15px;margin-top:14px}
+.reading-note h3{margin:6px 0 8px;font-size:17px;line-height:1.65}
+.wside p{color:#3f5669;line-height:1.84;font-size:14px}
+.idea{border-radius:12px;background:#ebf4fb;padding:13px 15px;margin:14px 0;color:#155e91}
+.idea p{margin:4px 0 0}
+.wside .caption{font-size:12px;color:#537084}
+.frow{display:grid;grid-template-columns:minmax(0,1fr) 56px 56px;align-items:center;gap:8px;border-bottom:1px solid #e7edf4;min-height:36px;font-size:13px}
+.frow>:not(:first-child),.frow .wa{text-align:right}
+.wboard{margin-top:16px;background:#f7f9fcef;padding:clamp(18px,2.1vw,38px);min-width:0}
+.wboard header,.wtools{flex-wrap:wrap}
+.wboard h2,.wside h2{letter-spacing:.01em}
+.wboard .wtools{margin:14px 0 10px;gap:12px}
+.wtabs,.months{display:flex;flex-wrap:wrap;gap:5px}
+.wtabs .wa,.wa[data-case]{border:1px solid #d7e2ed;background:#fff;color:#385974;border-radius:9px;padding:7px 13px;margin:0;font-weight:500}
+.wtabs .wa[aria-pressed=true],.months .wa[aria-pressed=true]{background:#215b94;color:#fff;border-color:#215b94}
+.wtabs .wa:hover,.months .wa:hover{box-shadow:0 3px 10px #25588315;transform:translateY(-1px);text-decoration:none}
+.wa[aria-pressed=true]:hover{color:#fff}
+.wa:focus-visible,.wpic:focus-visible,.seg-btn:focus-visible,summary:focus-visible{outline:3px solid #478fcc;outline-offset:3px}
+.accounts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(415px,100%),1fr));gap:16px;align-items:start;margin-top:20px}
+.acct,.log{padding:20px;background:white;border:1px solid #dce5ee;border-radius:14px;min-width:0}
+.acct h3,.log h3{margin:0;font-size:17px}
+.acct .judgment{font-weight:570;font-size:15px;color:#1b3854;line-height:1.75}
+.acct header,.log header{padding-bottom:13px;border-bottom:1px solid #e6edf4}
+.acct-count{display:flex;align-items:center;gap:9px;white-space:normal}
+.acct-count .wa{font-size:15px;font-weight:620}
+.acct details{margin:8px 0 14px}.acct summary,.wfold summary{cursor:pointer;color:#195b94;font-size:14px}
+.angles{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0}
+.angles .wa{font-size:12px;padding:4px 9px}
+.sample{margin:16px 0}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px;margin:18px 0 0}
+.months .wa{font-weight:650;text-align:center;font-size:15px;line-height:1.8;padding:10px 0;color:#20476a;background:#fff;border:1px solid #d6e2ed;border-radius:10px}
+.months .wa small{display:block;font-weight:400;font-size:12px}
+.months .wa[aria-pressed=true] small{color:#e3f2ff}
+.log,.wfold{margin-top:14px}
+.wfold{background:#fff;border-radius:14px;padding:16px;border:1px solid #dce6f1}
+.wfold>summary{font-size:17px;font-weight:650}
+.entry{display:grid;grid-template-columns:60px minmax(0,1fr);gap:9px;padding:14px 0;border-bottom:1px solid #e6edf4;align-items:baseline}
+.entry:last-child{border-bottom:none;padding-bottom:0}
+.entry time{font-size:14px;font-variant-numeric:tabular-nums;color:#53718d}
+.entry>div{display:flex;justify-content:space-between;align-items:baseline;gap:8px 18px;flex-wrap:wrap;min-width:0}
+.entry .wlink{font-weight:520;color:#183852;margin:0;line-height:1.65}
+.wlink,.wboard,.wside,.wmodal,.frow,.wtools{overflow-wrap:anywhere}
+.journal .wmodal{padding:0 clamp(15px,2.4vw,32px) 25px}
+.journal .wmodal>header{flex-wrap:nowrap}.wmodal>header b{min-width:0}
+.journal .wmodal>header button{flex-shrink:0}
+.journal .wboard footer{margin-top:22px;font-size:13px;padding-top:12px;border-top:1px solid #dce5ee}
+.journal .reader-history{flex-wrap:wrap;max-width:100%;color:white}
+.journal .reader-history span{white-space:normal;overflow-wrap:anywhere}
+@media(min-width:921px) and (min-height:1080px){.journal .wframe .wside{position:sticky;top:82px}}
+@media(max-width:1160px){.months{grid-template-columns:repeat(6,minmax(0,1fr))}.journal .wframe .timeline-content{padding:15px}.journal .wrow{gap:14px}.journal .topbar{gap:12px}.journal .seg-btn{padding-inline:11px}}
+@media(max-width:920px){
+.journal{--gutter:16px}
+.journal .topbar{display:grid;grid-template-columns:1fr auto;gap:8px;height:auto;padding:10px var(--gutter)!important;position:relative;top:auto;z-index:12}
+.journal .topbar-divider{display:none}.journal .topbar-right{grid-column:2;grid-row:1;justify-content:flex-end}
+.journal .topbar-tabs{grid-column:1/-1;grid-row:2;width:100%;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.journal .topbar-tabs .topbar-tab{font-size:13px!important;padding:8px 2px!important;min-width:0;white-space:normal}
+.journal .segment-wrap{padding-top:12px!important}
+.journal .timeline-date-group>.timeline-day{top:5px}.journal #search-bar .search-wrap{flex-basis:100%}
+.journal .filter-select{flex:1;width:0;min-width:0;max-width:none}
+.journal .sheet .wside{padding:0;position:static}
+.journal .monitor-settings-box,.journal .filter-options-box{position:fixed;top:64px;right:12px;left:auto;width:min(330px,calc(100vw - 24px));max-height:75dvh;overflow:auto}
+}
+@media(max-width:650px){
+.journal{--gutter:12px}.journal .topbar-logo{font-size:16px}.journal .monitor-settings>summary{font-size:12px;padding:6px 8px}
+.journal #company-segment{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+.journal .seg-btn,.journal .seg-btn[data-company=行业资讯]{margin:0;font-size:13px;min-height:33px;padding:6px 1px;white-space:normal;min-width:0}
+.journal .seg-btn[data-company=行业资讯]{grid-column:span 2}
+.journal #search-bar{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+.journal.wdash #search-bar,.journal.weekly-view #search-bar{display:none!important}
+.journal #search-bar .search-wrap{grid-column:1/-1;width:100%;min-width:0}
+.journal #search-bar select,.journal .filter-options>summary{width:100%;max-width:100%;height:36px;padding:7px;font-size:12px}
+.journal #search-bar .filter-options{grid-column:1/-1}
+.journal #search-bar .filter-options>summary{text-align:center;height:auto;min-height:26px;padding:4px;background:transparent;border:none}
+.journal #industry-source-slot:not(:empty){grid-column:1/-1}
+.journal #timeline-count{margin:10px 0 12px;gap:6px}
+.journal #timeline-count strong{font-size:13px}.journal #timeline-count>span{font-size:11px}
+.journal .wpic{width:100%;aspect-ratio:2.35}.journal .wrow{display:block}
+.journal .timeline-date-group>.timeline-day{font-size:12px;padding:7px 9px;gap:7px;position:static;margin-bottom:8px}
+.journal .timeline-day .timeline-day-label{font-size:14px}
+.journal .timeline-day .timeline-day-meta{font-size:11px}
+.journal .timeline-day-items{--time-width:36px;--rail-gap:13px}
+.journal .timeline-time{font-size:11px}.journal .wframe .timeline-content{padding:13px}
+.journal .timeline-title{font-size:15px}.wboard{padding:14px}.wboard h2{font-size:19px}
+.wtabs{gap:4px}.wtabs .wa{font-size:12px;padding:6px 8px}.wtools{gap:7px}
+.months{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.months .wa{font-size:13px;line-height:1.5;padding-block:7px}
+.log,.acct,.wfold{padding:13px}.wfold .log{padding-inline:0;border:0}
+.entry{grid-template-columns:40px minmax(0,1fr);gap:6px;padding:11px 0}
+.entry .wlink,.entry time{font-size:13px}.entry>div{gap:3px}
+.acct h3,.log h3{font-size:15px}
+}
+@media(max-width:365px){.journal .topbar-tabs .topbar-tab{font-size:12px!important}.journal #timeline-count>span{display:none}.journal .wa[data-w-field],[data-w-field]{font-size:12px;max-width:100%}}
+
+/* Keep the animated tab marker inside its track during a viewport change. */
+.journal .topbar-tabs{overflow:clip!important}
+.journal .topbar-tabs::before{max-width:100%}
+.journal .entry small{display:block;margin:3px 0 0}
+.journal .entry>div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:650px){.journal.wdash #company-segment{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.wpic img[data-wait]{visibility:hidden}

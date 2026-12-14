@@ -263,3 +263,27 @@ test('W50 renders the five-company issue and audit traces every cited URL', () =
   assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('weekly-report/embedded.js?v=20261213-w50'));
   assert(read('embedded.js').includes('?v=20261213-w50'));
 });
+
+test('journal layout keeps section anchors and sources across the archive',async()=>{
+ const {element,context}=setup();
+ context.window.watchEdition=true;
+ for(const [week] of element.issues){
+   const filename=week==='34'?'data.js':`data-W${week}.js`;
+   const copy={window:{}};
+   if(week==='37'){
+     const loader=fs.readFileSync(path.join(root,'monitor-content.js'),'utf8');
+     const helpers={editorialData:require('../monitor-editorial.json'),contentReady:Promise.resolve(),
+       editorialArticle:id=>require('../monitor-editorial-sources.json')[id],COMPANY_COLORS:{}};
+     vm.runInNewContext(loader.slice(loader.indexOf('window.monitorWeeklyData=')),Object.assign(copy,helpers));
+     copy.window.REPORT_DATA=await copy.window.monitorWeeklyData();
+   }else vm.runInNewContext(fs.readFileSync(path.join(root,'weekly-report',filename),'utf8'),copy);
+   const report=copy.window.REPORT_DATA;
+   const markup=element.issueMarkup(report,week==='50');
+   assert(markup.includes('class="reading"'),week);
+   const anchors=[...markup.matchAll(/data-section="([^"]+)"/g)].map(m=>m[1]);
+   assert(anchors.length>=4,week);
+   for(const id of anchors)assert(markup.includes(`id="${id}"`),week+id);
+   assert.equal(markup.includes('核对这 4 篇推送'),week==='50');
+   assert(!/href="javascript:|>undefined<|>null</.test(markup),week);
+ }
+});

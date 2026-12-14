@@ -8,7 +8,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>大厂内容观察台</title>
-<script src="weekly-report/embedded.js?v=20261213-w50&watch=1" defer></script>
+<script src="weekly-report/embedded.js?v=20261213-w50&watch=3" defer></script>
   <style>
     body.weekly-view .main-layout { grid-template-columns: minmax(0,1fr); }
     body.weekly-view .main-layout > .sidebar, body.weekly-view #company-segment { display:none; }
@@ -1699,9 +1699,9 @@ function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
 <script src="monitor-content.js?v=20261104-reader-v1"></script>
 <link rel="stylesheet" href="monitor-controls.css?v=20260917-background-panel">
 <script src="monitor-controls.js?v=20261104-reader-v1"></script>
-<script src="monitor-loading.js?v=20261104-reader-v1"></script>
-<script src="watch-core.js"></script>
-<script src="watch.js"></script>
+<script src="monitor-loading.js?v=20261214"></script>
+<script src="watch-core.js?v=4"></script>
+<script src="watch.js?v=4"></script>
 <script>
 // ═══════════════ BOOT ═══════════════
 async function main() {
@@ -1710,7 +1710,12 @@ async function main() {
     switchView('archive');
     return;
   }
-  await ensureReaderStarted();
+  const params=new URLSearchParams(location.search);
+  const target=params.get('company'), view=params.get('view');
+  if(window.watchEdition && Object.prototype.hasOwnProperty.call(companyLogoFiles,target))curCompany=target;
+  const ready=ensureReaderStarted();
+  if(window.watchEdition && ['charts','calendar'].includes(view))switchView(view);
+  await ready;
 }
 main();
 </script>

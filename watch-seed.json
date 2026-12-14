@@ -4,53 +4,111 @@
   "through": "2026-12-14",
   "companies": {
     "字节跳动": {
-      "summary": "12 月 3 日，字节招聘同日发出 TRAE 大学生大赛招募和奖学金名单。次日，招聘、字节范儿和 Seed 三个账号在 36 分钟内接力发布同一场 AGI 分享。",
+      "summary": "本期招聘号 6 篇，半数集中在 12 月 3 日。把这波发文都算作招人，会高估实际的岗位信息量。",
+      "change": "上期未收录该号发文。本期 1 日和 9 日都用“一篇笔记”解释岗位。中间穿插大赛招募、奖学金结果和创作者大会。4 日的 AGI 分享又由招聘、文化、研究三个账号共同发布。三个号用了同一个标题，求职者很难从标题看出这场分享跟自己的岗位有什么关系。",
+      "takeaway": "可以把技术嘉宾的一场分享拆成两个问题。技术号回答难题怎么解，招聘号追问实习生能接手其中哪一步。",
       "ids": [
-        "a5ced3f6903e3659de167796c112d25b0e2f64bb03d5cd3b8110aa9101766af5",
-        "c5b0cebde4b703d64a90cf552af28b96d2e3bc9bae8ec767ae5dd3ecb3631137",
-        "f3fa2387a9fec5cecf15ca74c2bf1ff8d276309910c64ca3051df8e46b2b0098",
-        "427c8dfa2241b6ac8220024dbab93de57220c4a0fee1ffd95961965fe21d5913",
+        "f91494a7ce387a0abcbb5e9fdce0aa8dde62378b908a8308688bcf5ea9b1c6e0",
         "e50ffeb971c86a3decbcc078726ebe8854072d1b2d02b9e11a5fa0aa0739182b",
         "e742b12739e97d7caebbc93cf39adb896bf43d4212742fc74c65bb0da8979173",
         "08abc03090132725530342d3d877a767b58e9198770dffedb62354f853a62aea",
         "fff2607fc63d6b1e5a0dd9801c8f74a12221b9ba16099ca4ceb149cdf0af7013",
         "5a758144c580e00ac5da642b822d8170b9485384d40eb3c1913a3afd91c05707",
-        "f91494a7ce387a0abcbb5e9fdce0aa8dde62378b908a8308688bcf5ea9b1c6e0"
+        "f3fa2387a9fec5cecf15ca74c2bf1ff8d276309910c64ca3051df8e46b2b0098",
+        "ad859f8e24c8f9cebb056f1fa7de28f7c810a7ea568ebc5f53c23790803b48b2",
+        "a5ced3f6903e3659de167796c112d25b0e2f64bb03d5cd3b8110aa9101766af5",
+        "c5b0cebde4b703d64a90cf552af28b96d2e3bc9bae8ec767ae5dd3ecb3631137",
+        "427c8dfa2241b6ac8220024dbab93de57220c4a0fee1ffd95961965fe21d5913",
+        "e5d2e0715cad57bf288e71d5c11701bcf337e64d20173e30af0e54c2d47df976",
+        "5c1c9a8aebb1686e4bd294b6a2348bfd808ff31b8ea0d7667e919274200da8ca",
+        "c2623a6e31e809066480f45d4153b26fa8bfd30397a63ed6b25fca694bd73a0f"
       ]
     },
     "腾讯": {
-      "summary": "腾讯招聘把校企培养和游戏实战营放在同一天介绍。技术团队则从员工如何识别 AI 文风、怎样删掉 30 万行代码切入，写 AI 在工作里的具体用法。",
+      "summary": "腾讯招聘从 5 篇减到 2 篇，校园活动仍有 2 篇。上期追踪一场快闪，这期分给两个项目。",
+      "change": "上期 5 篇里，清华「胖鹅来」快闪从 11 月 18 日的预约写到 26 日的回顾，隔了 8 天。本期 2 篇都在 12 月 4 日，一篇讲和高校共育人才，一篇给学生实战营入口。只看总量，会漏掉上期两篇稿子服务于同一场活动。",
+      "takeaway": "快手办校园赛，报名帖可以留一道题，复盘时把同一题和学生交出的作品放在一起。",
       "ids": [
         "5889ebdb379484163f032c666424dd5010bf1eafa2ef4f7fff579f58fa375814",
         "c6ffc8339cf6d00a8157f2389f8c762f8452e91968d75ebcf5f27effa6b01494",
+        "93183833334a1b6a0e32baf9538e581250b8591531a75ca05b8b7c96189eaf0b",
+        "f8ba084ffa22f1842c4e12372b0b5eeea4660fbcc47af0f7907eb9ffe1b8b2c9",
+        "37283c5c2852797d7567746da727c253fff41346ef27211e07836e5e8e06faae",
+        "9e6d15e7d81642c6a4ed6ba80bab9aa39f972e1a2ccb624868c6851b8c6ca95a",
+        "37283c5c2852797d7567746da727c253fff41346ef27211e07836e5e8e06faae",
         "02ea98f6c1b077db39899444811799278603c6596c3f9c2145f76904577a7aca",
         "b367b9baf986c48c28a976475ebef5292a8ec34696068d7601d6f31aa4649a1b"
+      ],
+      "evidence": [
+        "5889ebdb379484163f032c666424dd5010bf1eafa2ef4f7fff579f58fa375814",
+        "c6ffc8339cf6d00a8157f2389f8c762f8452e91968d75ebcf5f27effa6b01494",
+        "93183833334a1b6a0e32baf9538e581250b8591531a75ca05b8b7c96189eaf0b",
+        "f8ba084ffa22f1842c4e12372b0b5eeea4660fbcc47af0f7907eb9ffe1b8b2c9",
+        "37283c5c2852797d7567746da727c253fff41346ef27211e07836e5e8e06faae",
+        "9e6d15e7d81642c6a4ed6ba80bab9aa39f972e1a2ccb624868c6851b8c6ca95a",
+        "37283c5c2852797d7567746da727c253fff41346ef27211e07836e5e8e06faae"
       ]
     },
     "阿里": {
-      "summary": "12 月 11 日的同一次推送里，一篇从造机器人的少年写起，讲年轻人为什么选择 Accio，另一篇直接发布盒马星管培生招募。两种写法分别回答了“为什么来”和“有哪些机会”。",
+      "summary": "阿里招聘两期各发 5 篇，变化藏在开头选了谁。",
+      "change": "11 月 20 日的 T-Star 招募把 15 个课题方向放在标题里，26 日又用顶尖人才计划发出邀请。12 月 3 日和 11 日，两篇人物稿都把“选择”留给读者猜。11 日同批还有盒马管培生招募，人物稿和岗位公告承担了不同的任务。",
+      "takeaway": "可以把技术校招的人物稿和岗位说明放在同一批推送。人物稿讲一次具体选择，说明页列出入职后会接手的事。",
       "ids": [
         "0aaf79ace2f62fa0f16374fe6baa3bfef493ac9d452b4b9098d525c76404678b",
         "ab02b93401015202af942ab50898b57fc63d4b1536a139d94c48f5dff61795c3",
         "9daa0945f2e900dd68b13fa5af14953629899c4326aa21bbd59ee05b23490ecd",
-        "e4edc763bb20482fca892b7f6d97e0ad92dd6d9749f5fd60fa29076e49618538"
+        "e4edc763bb20482fca892b7f6d97e0ad92dd6d9749f5fd60fa29076e49618538",
+        "fc49cfe9f2a37740a61a72cf15226aa369e51a20c55326c877d656f0c26c6046",
+        "8a8bc087f4fea8dad6675f5473e3725c985a5473252ee91a3090d98244776d15",
+        "cbc5d982ad3eeae5440611322cc7f333ff16f03fd981f1319c0821c61b882d07",
+        "5b16a518f0a5ffc2c561892dd75210c5c44437b658815e9f04ee2f4da5d56ff0",
+        "cbc5d982ad3eeae5440611322cc7f333ff16f03fd981f1319c0821c61b882d07"
       ]
     },
     "美团": {
-      "summary": "12 月 10 日，美团招聘用收到校招 offer 的那一天串起回忆，同期发布 Keeta 社招。技术团队的两篇文章则分别讨论数据研发和搜索运营场景里的 Agent。",
+      "summary": "两期各有 2 篇。Keeta 连续出现，换了一个吸引人点开的理由。",
+      "change": "11 月 26 日的标题直接写“巴西团队热招”，12 月 10 日仍标社招，却从“一餐一饭”讲到世界。同期另一篇用收到校招 offer 的那一天讲个人经历。地域、业务和个人记忆，是同一个招聘号在用的三种入口。",
+      "takeaway": "做海外岗位推文时，标题可试写“地点＋岗位”和“当地用户的一天”两版。没有阅读数据，不能断定哪版更好。",
       "ids": [
-        "45f1debd4567da5260a505561645e24c82cc11f293694ace840207f6a95f53e7",
         "3d9db7c8386b4d46ed9d48f85b7bf9db60e9922edb20647bf7d1cd8f04b0f82a",
+        "45f1debd4567da5260a505561645e24c82cc11f293694ace840207f6a95f53e7",
         "1c8bfa0c702f30502c0da08a1c36b6e95e3f8d2ea9731e012def044edb699305",
+        "15d1fc463adb75ec25656fb27bbe30a2d03076afdc15c93fc3fcad2a7f66886d",
+        "11099926dce4b83025b7e8b4ecc1b86fd664b246afcc92709e82b8cb77f47fe9",
         "e609f4537efb7eece8073d59bf80eec234bc260798bd6bb8f7d0883b43172b95"
+      ],
+      "evidence": [
+        "3d9db7c8386b4d46ed9d48f85b7bf9db60e9922edb20647bf7d1cd8f04b0f82a",
+        "45f1debd4567da5260a505561645e24c82cc11f293694ace840207f6a95f53e7",
+        "1c8bfa0c702f30502c0da08a1c36b6e95e3f8d2ea9731e012def044edb699305",
+        "15d1fc463adb75ec25656fb27bbe30a2d03076afdc15c93fc3fcad2a7f66886d",
+        "11099926dce4b83025b7e8b4ecc1b86fd664b246afcc92709e82b8cb77f47fe9"
       ]
     },
     "小红书": {
-      "summary": "文化号从“创业初期六点就得包快递”讲起。技术号在 12 月 11 日、12 日连续介绍 RedRSI 系列的推理与后训练项目，形成两条不同的叙事线。",
+      "summary": "招聘号本期未收录新稿。技术号连发开源消息，无法据此推断招聘在转向。",
+      "change": "上期两篇都在 11 月 24 日，一篇是青草计划招募，一篇写校招生如何把想法做成百万下载的作品。前者给机会，后者给读者一个可以想象的结果。两篇并列，不能把后者当成青草计划的培养成果。",
+      "takeaway": "校园活动可以搭配一篇同龄人的作品故事，清楚交代作品与活动的关系，避免把个人经历写成项目承诺。",
       "ids": [
+        "948505329aea6429702132bd474963346edafa51f3d95de4465a4f2a5d7d3299",
+        "9ff2e85c4e7f44033d9bf0204f075abe47984da3a75f63c6a1710caf0132f053",
+        "3d8d5a95754384c0c07666b73ecc05fd8e9c78b39f33e53b9522a9ae9246f1a2",
+        "9ff2e85c4e7f44033d9bf0204f075abe47984da3a75f63c6a1710caf0132f053",
+        "3d8d5a95754384c0c07666b73ecc05fd8e9c78b39f33e53b9522a9ae9246f1a2",
+        "a0af501edf5d5d5bf4cc6bfee22172e87fd96912f33bd12c6324e06126656e6b",
+        "f9034b5882a9cbbcbd5508e423c1792d5de7c569afc0c52dca1cb4db537d827b",
         "fd72df41ae031b5a6c2ae17790c3a0a79869d0e94346d227b2b7d690906fcc08",
-        "a86db1865563a5a6895a2e9c4c73cb523f4de3ea32a784da9ef276701f6bbcc6",
-        "948505329aea6429702132bd474963346edafa51f3d95de4465a4f2a5d7d3299"
+        "a86db1865563a5a6895a2e9c4c73cb523f4de3ea32a784da9ef276701f6bbcc6"
+      ],
+      "evidence": [
+        "948505329aea6429702132bd474963346edafa51f3d95de4465a4f2a5d7d3299",
+        "9ff2e85c4e7f44033d9bf0204f075abe47984da3a75f63c6a1710caf0132f053",
+        "3d8d5a95754384c0c07666b73ecc05fd8e9c78b39f33e53b9522a9ae9246f1a2",
+        "9ff2e85c4e7f44033d9bf0204f075abe47984da3a75f63c6a1710caf0132f053",
+        "3d8d5a95754384c0c07666b73ecc05fd8e9c78b39f33e53b9522a9ae9246f1a2",
+        "a0af501edf5d5d5bf4cc6bfee22172e87fd96912f33bd12c6324e06126656e6b",
+        "f9034b5882a9cbbcbd5508e423c1792d5de7c569afc0c52dca1cb4db537d827b",
+        "a86db1865563a5a6895a2e9c4c73cb523f4de3ea32a784da9ef276701f6bbcc6"
       ]
     }
   },

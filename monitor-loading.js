@@ -55,10 +55,11 @@ async function readPages(chunks,epoch){
         const page=await readerJSON(`${SNAPSHOT_BASE}/${chunk.path}`);
         if(!Array.isArray(page.items))throw Error('invalid page');
         if(readerState.epoch!==epoch)return;
-        readerState.pages.set(chunk.path,page);applyReaderPages();
+        readerState.pages.set(chunk.path,page);
       }catch(error){failures.push(chunk.path);}
     }));
     if(readerState.epoch!==epoch)return;
+    if(i===0 || i+3>=chunks.length)applyReaderPages();
   }
   if(failures.length)throw Error('部分动态未能读取，已保留成功加载的内容，请重试。');
 }
@@ -91,8 +92,8 @@ if(usingSnapshot){
       const target=manifest.chunks.filter(c=>{const keep=covered<loadedCount||initial.includes(c);covered+=c.count;return keep;});
       const current=new Set(manifest.chunks.map(c=>c.path));
       for(const key of readerState.pages.keys())if(!current.has(key))readerState.pages.delete(key);
-      await readPages(target.filter(c=>!readerState.pages.has(c.path)),epoch);
-      applyReaderPages();
+      const missing=target.filter(c=>!readerState.pages.has(c.path));
+      if(missing.length)await readPages(missing,epoch);else applyReaderPages();
     }catch(error){readerState.error='动态暂时无法完整读取，已保留现有内容，请重试。';setStatus('读取未完成 · 可重试');}
     finally{readerState.loading=false;readerNotice();}
   };

@@ -20,7 +20,7 @@ class IndustryWeekly extends HTMLElement {
     const options = this.issues.map(([week,range],index) =>
       `<option value="${week}">${this.pickerRange(range)} · 第${week}期${index===0?'（最新）':''}</option>`
     ).join('');
-    this.shadowRoot.innerHTML = `<link rel="stylesheet" href="weekly-report/embedded.css?v=20261026-w43"><link rel="stylesheet" href="weekly-report/embedded-layout.css?v=20261026-w43"><div class="masthead" id="report-top"><div><h1>行业周报</h1><p>招聘 · 技术 · 企业文化 · 行业趋势</p></div><div class="issue-picker"><label for="week-picker">选择期数</label><select id="week-picker" aria-label="选择周报日期">${options}</select></div></div><div class="content" aria-live="polite"></div>`;
+    this.shadowRoot.innerHTML = `${window.watchEdition?'<link rel="stylesheet" href="weekly-report/journal.css?v=3">':'<link rel="stylesheet" href="weekly-report/embedded.css?v=20261026-w43"><link rel="stylesheet" href="weekly-report/embedded-layout.css?v=20261026-w43">'}<div class="masthead" id="report-top"><div><h1>行业周报</h1><p>招聘 · 技术 · 企业文化 · 行业趋势</p></div><div class="issue-picker"><label for="week-picker">选择期数</label><select id="week-picker" aria-label="选择周报日期">${options}</select></div></div><div class="content" aria-live="polite"></div>`;
     this.shadowRoot.querySelector('select').addEventListener('change', () => this.load(true));
     this.shadowRoot.addEventListener('click', event => {
       const button = event.target.closest('[data-section]');
@@ -138,23 +138,37 @@ class IndustryWeekly extends HTMLElement {
       return `<section class="report-section${insight ? ' insight' : ''}"><h3>${escape(title)}</h3>${Array.isArray(section.content) ? `<ul>${section.content.map(t => `<li>${rich(t)}</li>`).join('')}</ul>` : `<p>${rich(section.content)}</p>`}${section.sources?.length ? `<details class="sources"><summary>查看来源 · ${section.sources.length} 篇</summary><ul>${section.sources.map(s => `<li>${link(s.url, s.name, 'source-link')}${s.published_at ? `<span class="source-date">${escape(s.published_at.slice(0,10))}</span>` : ''}</li>`).join('')}</ul></details>` : ''}</section>`;
     }).join('');
     const companies = (data.companies || []).filter(co => Object.values(co.sections || {}).some(s => s.display !== false));
+    if(window.watchEdition){
+      const chapters=Object.entries(data.industry?.sections||{}).filter(([,v])=>v&&v.display!==false);
+      const advice=chapters.filter(([t])=>/快手|建议|启发/.test(t));
+      const evidence=chapters.filter(([t])=>/边界|覆盖|核验|口径|缺口/.test(t));
+      const industry=chapters.filter(row=>!advice.includes(row)&&!evidence.includes(row));
+      const all=data.headlines||[];
+      const priority=all.filter(h=>/招聘|校招|校园|人才|雇主|员工|实习|挑战赛|评审|作品/.test([h.title,h.tag,h.summary].join(' ')));
+      const lead=priority.length?priority:all.slice(0,3);
+      const news=all.filter(h=>!lead.includes(h));
+      const note=(hl,i)=>`<article class="lead"><span>${String(i+1).padStart(2,'0')} ／ ${escape(hl.tag||'本周选读')}</span><h3>${link(hl.url,hl.title)}</h3><p>${rich(hl.summary)}</p></article>`;
+      const nav=[['lead','本周选读'],['company','五家公司'],...(advice.length?[['ideas','策划参考']]:[]),['industry','行业动态'],['sources','资料说明']];
+      const special=issue==='50'?`<section class="desk"><span>编辑观察 · 招聘号</span><h2>同一批推送，怎么讲人，也讲岗位？</h2>
+      <p>12 月 10 日，美团招聘把收到校招 offer 的回忆和 Keeta 社招放在一起。次日，阿里招聘用造机器人的少年带出 Accio 团队，同批还发了盒马星管培生招募。</p>
+      <p>两家都把人物故事和机会放在同一天，但主角和招聘岗位未必来自同一团队。快手做类似选题时，可以让同一位新人讲一次真实选择，再把读者带到他所在团队的岗位说明，减少两篇稿子之间的跳转成本。</p>
+      <details><summary>核对这 4 篇推送</summary><ul>${[{"title":"从造机器人的少年说起，这群年轻人为什么选择 Accio？","name":"阿里巴巴集团招聘","url":"https://i.hhbboo.com/go/psMQADmWNIkBARUKARAmAAAAAIX2MUgzNTM0NzUwODU2LJpFor6GPY8Z0yQW5SFhYvvx-5gsrUHurgC299AwTacmx9XxEjKBKbf8nOw-KvT8b_5ijiYn"},{"title":"盒马丨2027届盒马星管培生招聘正式启动！","name":"阿里巴巴集团招聘","url":"https://i.hhbboo.com/go/jCydSb8fKywBARUKAhAmAAAAAIX2MUgzNTM0NzUwODU2FOMzh2QYK8plDiEsB-jgz_uItcSnCkNewe-J-1-A3VvlSZrTVJYOBJ-ULmR6YlrorJ1DSNDh"},{"title":"社招 ｜和 Keeta 一起，从一餐一饭探索世界","name":"美团招聘","url":"https://i.hhbboo.com/go/6ar9TbgHU78BARUKAhAmAAAAAKZvOwIyMzk3NjIzMjAyGmlKuOIFCLMuteZd0C1Qy4TBees_iCJEdiOc6Zv5Ei8rM4pLOfCFYVzG0dtFhpGpV3cyDWSa"},{"title":"那年今日，我收到了美团核心本地商业的校招 offer","name":"美团招聘","url":"https://i.hhbboo.com/go/aVdOr6Wz1icBARUKARAmAAAAAKZvOz8yMzk3NjIzMjAy4mgW997iCyExZPP9kSfaxYRQ3rEtlPsvsU6niXwqfQGGiw4QI4cZbQ2Hvvfyjw2Re9Dde65T"}].map(s=>`<li>${escape(s.name)} · ${link(s.url,s.title)}</li>`).join('')}</ul></details></section>`:'';
+      return `<section class="edition">
+        <header class="issue-title"><span>第 ${escape(issue)} 期 ${latest?' · 最新':''}</span><h2>${escape(this.displayRange(data.range))}</h2></header>
+        <div class="layout">
+          <nav aria-label="本期目录">${nav.map(([id,name],i)=>`<button data-section="${prefix}-${id}" ${i?'':'aria-current="location"'}>${name}</button>`).join('')}</nav>
+          <main class="reading">
+            <section id="${prefix}-lead">${special}<h2>本周选读</h2>${lead.map(note).join('')}</section>
+            <section id="${prefix}-company"><h2>公司观察</h2>${companies.map(c=>`<article class="profile"><header><h3>${escape(c.name)}</h3><button data-company-view="${escape(c.name.includes('阿里')?'阿里':c.name)}">看时间线 ↗</button></header><p class="intro">${rich(c.summary||'')}</p>${sections(c.sections)}</article>`).join('')}</section>
+            ${advice.length?`<section id="${prefix}-ideas"><h2>策划参考</h2>${sections(Object.fromEntries(advice))}</section>`:''}
+            <section id="${prefix}-industry"><h2>行业动态</h2>${sections(Object.fromEntries(industry))}${news.map(note).join('')}</section>
+            <section id="${prefix}-sources"><h2>资料说明</h2>${sections(Object.fromEntries(evidence))}<p>${escape(typeof data.meta==='string'?data.meta:'各段所用资料见对应的来源列表。')}</p></section>
+          </main>
+        </div>
+      </section>`;
+    }
     const card = co => `<article class="company" data-node="${escape(co.name)}" id="${prefix}-section-${escape(co.id)}" style="--brand:${/^#[a-f\d]{6}$/i.test(co.color) ? co.color : '#245bba'}"><header class="company-header"><h2>${escape(co.name)}</h2>${co.summary ? `<p class="company-summary">${escape(co.summary)}</p>` : ''}${co.id!=='industry'?`<button class="company-view" data-company-view="${escape(co.name.includes('阿里')?'阿里':co.name)}">查看最新动态 ↗</button>`:''}</header>${sections(co.sections)}${co.takeaway ? `<aside class="takeaway"><h3><span aria-hidden="true">↗</span> 可借鉴点 <small>编辑观察</small></h3><p>${escape(co.takeaway)}</p></aside>` : ''}</article>`;
-    const focus=window.watchEdition;
-    const list=Object.entries(data.industry?.sections||{});
-    const advice=list.filter(([k])=>/快手|建议|启发/.test(k));
-    const rest=Object.fromEntries(list.filter(pair=>!advice.includes(pair)));
-    const employer=/校招|校园|实习|招聘|人才|职场|雇主|团队|员工|面试|活动|挑战赛|作品|比赛|实践营|奖学金/;
-    const headlines=data.headlines||[];
-    const priority=headlines.filter(h=>employer.test([h.tag,h.title,h.summary].join(' ')));
-    const lead=focus&&priority.length?priority:headlines;
-    const extra=headlines.filter(h=>!lead.includes(h));
-    const industry={id:'industry',name:'行业综合'};
-    const adviceNav=advice.length?[{id:'takeaways',name:'给快手的建议'}]:[];
-    const nav=[{id:'headlines',name:'本周头条'},...(focus?[...companies,...adviceNav,industry]:[industry,...companies])];
-    const industryBlock=card({...industry,color:'#245bba',summary:'',sections:focus?rest:data.industry?.sections});
-    const examples=companies.flatMap(co=>Object.values(co.sections||{}).filter(v=>v.display!==false).flatMap(v=>Array.isArray(v.sources)?v.sources:[]).filter(x=>x&&employer.test(x.name)).map(x=>({...x,company:co.name})));
-    const candidates=[...new Map(examples.map(x=>[x.url,x])).values()].slice(0,5);
-    const resources=focus&&candidates.length?`<section class="report-section"><h3>人才项目与选题参考</h3><ul>${candidates.map(x=>`<li>${escape(x.company)} · ${link(x.url,x.name)}</li>`).join('')}</ul></section>`:'';
+    const nav = [{id:'headlines', name:'本周头条'}, {id:'industry', name:'行业综合'}, ...companies];
     return `<section class="weekly-issue" data-week="${escape(issue)}">
       <header class="issue-header"><div class="eyebrow"><span>W${escape(issue)}${latest?' · 最新':''}</span></div><h2>2026年第${escape(issue)}周</h2><p class="issue-date">${escape(this.displayRange(data.range))}${data.updatedAt ? ` · <time datetime="${escape(data.updatedAt)}">${escape(data.updatedAt.replace(/-/g,'/'))} 更新</time>` : ''}</p>
 </header>
@@ -162,12 +176,10 @@ class IndustryWeekly extends HTMLElement {
         <aside class="directory"><nav class="issue-toc" aria-label="第${escape(issue)}期目录"><p>本期目录</p>${nav.map((co,i) => `<button data-section="${prefix}-section-${escape(co.id)}"${i===0?' aria-current="location"':''}>${escape(co.name)}</button>`).join('')}</nav></aside>
         <main class="reading">
           <section class="block" id="${prefix}-section-headlines"><div class="section-heading"><h2>本周头条</h2></div>
-          ${lead.map((h, i) => `<article class="headline" data-node="重点 ${String(i+1).padStart(2, '0')}"><div class="headline-top"><span class="rank">${i === 0 ? '本期焦点 / 01' : String(i+1).padStart(2, '0')}</span><span class="tag">${escape(h.tag)}</span>${h.published_at ? `<time>${escape(h.published_at.slice(0,10))}</time>` : ''}</div><h3>${link(h.url, h.title)}</h3><p class="excerpt">${rich(h.summary)}</p>${link(h.url, '阅读原文', 'original')}</article>`).join('')}
+          ${(data.headlines || []).map((h, i) => `<article class="headline" data-node="重点 ${String(i+1).padStart(2, '0')}"><div class="headline-top"><span class="rank">${i === 0 ? '本期焦点 / 01' : String(i+1).padStart(2, '0')}</span><span class="tag">${escape(h.tag)}</span>${h.published_at ? `<time>${escape(h.published_at.slice(0,10))}</time>` : ''}</div><h3>${link(h.url, h.title)}</h3><p class="excerpt">${rich(h.summary)}</p>${link(h.url, '阅读原文', 'original')}</article>`).join('')}
           </section>
-          ${focus?resources:`<section class="block">${industryBlock}</section>`}
+          <section class="block">${card({id:'industry',name:'行业综合',color:'#245bba',summary:'',sections:data.industry?.sections})}</section>
           <div class="section-heading"><h2>公司观察</h2></div>${companies.map(card).join('')}
-          ${focus&&advice.length?`<section class="report-section insight" id="${prefix}-section-takeaways">${sections(Object.fromEntries(advice))}</section>`:''}
-          ${focus?`<section class="block">${industryBlock}${extra.map(h=>`<article class="report-section"><h3>${link(h.url,h.title)}</h3><p>${rich(h.summary)}</p></article>`).join('')}</section><p class="report-end">${typeof data.meta==='string'?escape(data.meta):''}</p>`:''}
           <p class="report-end">${escape(this.displayRange(data.range))} · 第${escape(issue)}期完</p>
         </main>
       </div>
