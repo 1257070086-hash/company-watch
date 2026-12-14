@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14T19:12:00+08:00",
+  "through": "2026-12-14",
+  "companies": {
+    "字节跳动": {
+      "summary": "12 月 3 日，字节招聘同日发出 TRAE 大学生大赛招募和奖学金名单。次日，招聘、字节范儿和 Seed 三个账号在 36 分钟内接力发布同一场 AGI 分享。",
+      "ids": [
+        "a5ced3f6903e3659de167796c112d25b0e2f64bb03d5cd3b8110aa9101766af5",
+        "c5b0cebde4b703d64a90cf552af28b96d2e3bc9bae8ec767ae5dd3ecb3631137",
+        "f3fa2387a9fec5cecf15ca74c2bf1ff8d276309910c64ca3051df8e46b2b0098",
+        "427c8dfa2241b6ac8220024dbab93de57220c4a0fee1ffd95961965fe21d5913",
+        "e50ffeb971c86a3decbcc078726ebe8854072d1b2d02b9e11a5fa0aa0739182b",
+        "e742b12739e97d7caebbc93cf39adb896bf43d4212742fc74c65bb0da8979173",
+        "08abc03090132725530342d3d877a767b58e9198770dffedb62354f853a62aea",
+        "fff2607fc63d6b1e5a0dd9801c8f74a12221b9ba16099ca4ceb149cdf0af7013",
+        "5a758144c580e00ac5da642b822d8170b9485384d40eb3c1913a3afd91c05707",
+        "f91494a7ce387a0abcbb5e9fdce0aa8dde62378b908a8308688bcf5ea9b1c6e0"
+      ]
+    },
+    "腾讯": {
+      "summary": "腾讯招聘把校企培养和游戏实战营放在同一天介绍。技术团队则从员工如何识别 AI 文风、怎样删掉 30 万行代码切入，写 AI 在工作里的具体用法。",
+      "ids": [
+        "5889ebdb379484163f032c666424dd5010bf1eafa2ef4f7fff579f58fa375814",
+        "c6ffc8339cf6d00a8157f2389f8c762f8452e91968d75ebcf5f27effa6b01494",
+        "02ea98f6c1b077db39899444811799278603c6596c3f9c2145f76904577a7aca",
+        "b367b9baf986c48c28a976475ebef5292a8ec34696068d7601d6f31aa4649a1b"
+      ]
+    },
+    "阿里": {
+      "summary": "12 月 11 日的同一次推送里，一篇从造机器人的少年写起，讲年轻人为什么选择 Accio，另一篇直接发布盒马星管培生招募。两种写法分别回答了“为什么来”和“有哪些机会”。",
+      "ids": [
+        "0aaf79ace2f62fa0f16374fe6baa3bfef493ac9d452b4b9098d525c76404678b",
+        "ab02b93401015202af942ab50898b57fc63d4b1536a139d94c48f5dff61795c3",
+        "9daa0945f2e900dd68b13fa5af14953629899c4326aa21bbd59ee05b23490ecd",
+        "e4edc763bb20482fca892b7f6d97e0ad92dd6d9749f5fd60fa29076e49618538"
+      ]
+    },
+    "美团": {
+      "summary": "12 月 10 日，美团招聘用收到校招 offer 的那一天串起回忆，同期发布 Keeta 社招。技术团队的两篇文章则分别讨论数据研发和搜索运营场景里的 Agent。",
+      "ids": [
+        "45f1debd4567da5260a505561645e24c82cc11f293694ace840207f6a95f53e7",
+        "3d9db7c8386b4d46ed9d48f85b7bf9db60e9922edb20647bf7d1cd8f04b0f82a",
+        "1c8bfa0c702f30502c0da08a1c36b6e95e3f8d2ea9731e012def044edb699305",
+        "e609f4537efb7eece8073d59bf80eec234bc260798bd6bb8f7d0883b43172b95"
+      ]
+    },
+    "小红书": {
+      "summary": "文化号从“创业初期六点就得包快递”讲起。技术号在 12 月 11 日、12 日连续介绍 RedRSI 系列的推理与后训练项目，形成两条不同的叙事线。",
+      "ids": [
+        "fd72df41ae031b5a6c2ae17790c3a0a79869d0e94346d227b2b7d690906fcc08",
+        "a86db1865563a5a6895a2e9c4c73cb523f4de3ea32a784da9ef276701f6bbcc6",
+        "948505329aea6429702132bd474963346edafa51f3d95de4465a4f2a5d7d3299"
+      ]
+    }
+  },
+  "events": [
+    {
+      "company": "字节跳动",
+      "id": "a5ced3f6903e3659de167796c112d25b0e2f64bb03d5cd3b8110aa9101766af5",
+      "title": "TRAE 大学生创造力大赛启动",
+      "topic": "校园活动",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "字节跳动",
+      "id": "f3fa2387a9fec5cecf15ca74c2bf1ff8d276309910c64ca3051df8e46b2b0098",
+      "title": "字节跳动奖学金名单公布",
+      "topic": "校园活动",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "字节跳动",
+      "id": "e50ffeb971c86a3decbcc078726ebe8854072d1b2d02b9e11a5fa0aa0739182b",
+      "title": "三个账号共同发布 AGI 分享",
+      "topic": "技术品牌",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "字节跳动",
+      "id": "f91494a7ce387a0abcbb5e9fdce0aa8dde62378b908a8308688bcf5ea9b1c6e0",
+      "title": "采购岗位解读",
+      "topic": "求职指导",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "腾讯",
+      "id": "5889ebdb379484163f032c666424dd5010bf1eafa2ef4f7fff579f58fa375814",
+      "title": "与哈工大（深圳）共育 AI 人才",
+      "topic": "校园活动",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "腾讯",
+      "id": "c6ffc8339cf6d00a8157f2389f8c762f8452e91968d75ebcf5f27effa6b01494",
+      "title": "腾讯游戏星跃实战营",
+      "topic": "校园活动",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "腾讯",
+      "id": "02ea98f6c1b077db39899444811799278603c6596c3f9c2145f76904577a7aca",
+      "title": "员工如何识别 AI 文风",
+      "topic": "企业文化",
+      "date": "2026-12-10"
+    },
+    {
+      "company": "腾讯",
+      "id": "b367b9baf986c48c28a976475ebef5292a8ec34696068d7601d6f31aa4649a1b",
+      "title": "用 AI 删掉 30 万行代码",
+      "topic": "技术品牌",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "阿里",
+      "id": "0aaf79ace2f62fa0f16374fe6baa3bfef493ac9d452b4b9098d525c76404678b",
+      "title": "年轻人为什么选择 Accio",
+      "topic": "员工故事",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "阿里",
+      "id": "ab02b93401015202af942ab50898b57fc63d4b1536a139d94c48f5dff61795c3",
+      "title": "盒马星管培生招募",
+      "topic": "招聘招募",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "阿里",
+      "id": "9daa0945f2e900dd68b13fa5af14953629899c4326aa21bbd59ee05b23490ecd",
+      "title": "两位阿里同学的选择",
+      "topic": "员工故事",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "美团",
+      "id": "45f1debd4567da5260a505561645e24c82cc11f293694ace840207f6a95f53e7",
+      "title": "回看收到校招 offer 的一天",
+      "topic": "员工故事",
+      "date": "2026-12-10"
+    },
+    {
+      "company": "美团",
+      "id": "3d9db7c8386b4d46ed9d48f85b7bf9db60e9922edb20647bf7d1cd8f04b0f82a",
+      "title": "Keeta 社招",
+      "topic": "招聘招募",
+      "date": "2026-12-10"
+    },
+    {
+      "company": "美团",
+      "id": "e609f4537efb7eece8073d59bf80eec234bc260798bd6bb8f7d0883b43172b95",
+      "title": "在搜索运营中使用 Agent",
+      "topic": "技术品牌",
+      "date": "2026-12-10"
+    },
+    {
+      "company": "小红书",
+      "id": "fd72df41ae031b5a6c2ae17790c3a0a79869d0e94346d227b2b7d690906fcc08",
+      "title": "创业早期的包快递日常",
+      "topic": "企业文化",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "小红书",
+      "id": "a86db1865563a5a6895a2e9c4c73cb523f4de3ea32a784da9ef276701f6bbcc6",
+      "title": "开源 RedRSI-Serve",
+      "topic": "技术品牌",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "小红书",
+      "id": "948505329aea6429702132bd474963346edafa51f3d95de4465a4f2a5d7d3299",
+      "title": "开源 RedRSI-RL",
+      "topic": "技术品牌",
+      "date": "2026-12-12"
+    }
+  ]
+}

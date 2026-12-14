@@ -8,7 +8,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>大厂内容观察台</title>
-<script src="weekly-report/embedded.js?v=20261213-w50" defer></script>
+<script src="weekly-report/embedded.js?v=20261213-w50&watch=1" defer></script>
   <style>
     body.weekly-view .main-layout { grid-template-columns: minmax(0,1fr); }
     body.weekly-view .main-layout > .sidebar, body.weekly-view #company-segment { display:none; }
@@ -556,7 +556,7 @@ const AI_BASE  = 'https://api.deepseek.com/v1';
 const PAGE_SZ  = 25;
 
 // 本地直连采集器；云端从独立数据分支读取自动更新的脱敏快照。
-const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+const isLocalHost = ['localhost','127.0.0.1'].includes(location.hostname) && !new URLSearchParams(location.search).has('preview');
 const CLOUD_SNAPSHOT_BASE = 'https://raw.githubusercontent.com/1257070086-hash/company-watch/cloud-data/data-snapshot';
 const SNAPSHOT_BASE = isLocalHost ? './data-snapshot' : CLOUD_SNAPSHOT_BASE;
 const WEWE_BASE     = 'http://127.0.0.1:8080';
@@ -1700,6 +1700,8 @@ function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
 <link rel="stylesheet" href="monitor-controls.css?v=20260917-background-panel">
 <script src="monitor-controls.js?v=20261104-reader-v1"></script>
 <script src="monitor-loading.js?v=20261104-reader-v1"></script>
+<script src="watch-core.js"></script>
+<script src="watch.js"></script>
 <script>
 // ═══════════════ BOOT ═══════════════
 async function main() {
