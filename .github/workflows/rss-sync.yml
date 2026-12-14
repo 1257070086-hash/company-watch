@@ -46,6 +46,12 @@ jobs:
       - name: Build lightweight reader pages
         run: python3 site/scripts/build_reader_data.py --snapshot cloud-data/data-snapshot
 
+      - name: Build account index and small covers
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet --target "$RUNNER_TEMP/watch-deps" pillow
+          PYTHONPATH="$RUNNER_TEMP/watch-deps" python3 site/scripts/watch_assets.py cloud-data/data-snapshot cloud-data/data-snapshot/watch-cache 18
+
       - name: Publish updated snapshot
         working-directory: cloud-data
         run: |
