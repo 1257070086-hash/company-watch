@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "f87185093ab27ad1f1ee43af1803d89b756828d86d452399763d083d8dc30f06",
+      "title": "大厂人正在向具身智能赛道密集流动",
+      "url": "https://mp.weixin.qq.com/s/-DfYeJ8MctHanUW7gIIIqg",
+      "content_html": "",
+      "description": "大厂人正在向具身智能赛道密集流动 近半年这种趋势愈发明显🤔🤔 -前 OpenAI 研究员王若宸， 近期加盟了任少卿创办的物理 AI 公司； -前华为中国政企 CMO 邱恒， 前不久转入智元，主管市场商业化； -前字节 GenAI 研发负责人文石磊， 上半年以合伙人身份加入章鱼动力； -据厂哥获悉，前小米媒介总监方芳， 在离开大疆后，近日也加入了章鱼动力， 负责品牌与公关事务。据了解，接下来章鱼动力 将参展 CES 2027，携新品在全球亮相。 能看得出，从算法、模型、硬件， 到市场、商业化、品牌和公关媒介， 各种背景的大厂人，都开始往这一赛道聚集。 #具身智能 #互联网大厂 #职场 #互联网 #大厂",
+      "body_text": "大厂人正在向具身智能赛道密集流动 近半年这种趋势愈发明显🤔🤔 -前 OpenAI 研究员王若宸， 近期加盟了任少卿创办的物理 AI 公司； -前华为中国政企 CMO 邱恒， 前不久转入智元，主管市场商业化； -前字节 GenAI 研发负责人文石磊， 上半年以合伙人身份加入章鱼动力； -据厂哥获悉，前小米媒介总监方芳， 在离开大疆后，近日也加入了章鱼动力， 负责品牌与公关事务。据了解，接下来章鱼动力 将参展 CES 2027，携新品在全球亮相。 能看得出，从算法、模型、硬件， 到市场、商业化、品牌和公关媒介， 各种背景的大厂人，都开始往这一赛道聚集。 #具身智能 #互联网大厂 #职场 #互联网 #大厂",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/sz_mmbiz_jpg/MC1nFvXS8MjPj8mzSS2bficoBicjknbMpiaCLeydZP3V3QM07x1ialTL9yiaZUbyp0P0GicSFsUZicR6TgYIwsMYwFYhFNYbKhRucmeLbXNnyaI0mY/0?wx_fmt=jpeg",
+      "date_modified": "2026-12-15T06:32:44Z",
+      "date_published": "2026-12-15T06:32:44Z",
+      "summary": "近半年，大厂人向具身智能赛道流动的趋势愈发明显：前OpenAI研究员王若宸加盟任少卿创办的物理AI公司，前华为中国政企CMO邱恒转入智元主管市场商业化，前字节GenAI研发负责人文石磊以合伙人身份加入章鱼动力，前小米媒介总监方芳离开大疆后也加入章鱼动力负责品牌与公关。章鱼动力将参展CES 2027并携新品全球亮相。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "1a90e849cde62687667961b76aefcd71a5269342f81fcd97089fc6eb557beb0b",
+        "generated_at": "2026-12-15T07:53:18.292122Z"
+      }
+    },
+    {
       "id": "e883fb7e74b53ab24664ba800d5d5f169baa8ddcf4c87e0b275d219a92775a33",
       "title": "2026年年底的最后一战：视频生成模型大战",
       "url": "https://i.hhbboo.com/go/mgNgmmI32iMBARUKARAmAAAAAIX1_wMzMjI1OTY0NDkx7wIjmxlpSsxx7VFvuL_0B-nfA8jfGSzpzZF5xJ_kXgEGF2iDhLyy9CoKCNvrdcL0i7o10aoI",
