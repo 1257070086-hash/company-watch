@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "5cd7e4f9c7e68dbb46c92973def5db7c7a70a299819643cb9502e161cd66f1fc",
+      "title": "原虎鲸樊路远与韩国男星李政宰成立合资公司",
+      "url": "https://mp.weixin.qq.com/s/tUHEL6SkNV7cf60An1dUjw",
+      "content_html": "",
+      "description": "12月17日，据《AUV视界》消息，韩国文化内容企业Artist Company日前与原阿里巴巴合伙人、原虎鲸文娱集团董事长兼CEO樊路远签署谅解备忘录（MOU），双方将共同推进影视内容业务合作。 双方于本月8日在北京举行MOU签署仪式，Artist Company代表理事朴圣贤（音）、演员李政宰，以及樊路远等出席签约仪式。 根据协议，双方将推动成立一家新的电影及视频内容公司，整合韩中两国的内容产业资源与制作能力，开发面向全球市场的影视作品，进一步拓展国际内容市场。 樊路远在阿里系工作多年，曾参与推动支付宝、余额宝等金融科技业务的发展，后担任阿里影业以及阿里大文娱董事长兼CEO，负责以优酷、大麦娱乐等主要平台为基础的内容业务。 上个月，樊路远卸任阿里所有职务，决定独立创业，此次选择Artist Company作为首个合作伙伴，着手布局新的内容产业项目。 Artist Company是知名演员李政宰与郑雨盛于2016年共同创立的经纪公司，今年10月，郑雨盛提前卸任公司内部董事职务。",
+      "body_text": "12月17日，据《AUV视界》消息，韩国文化内容企业Artist Company日前与原阿里巴巴合伙人、原虎鲸文娱集团董事长兼CEO樊路远签署谅解备忘录（MOU），双方将共同推进影视内容业务合作。 双方于本月8日在北京举行MOU签署仪式，Artist Company代表理事朴圣贤（音）、演员李政宰，以及樊路远等出席签约仪式。 根据协议，双方将推动成立一家新的电影及视频内容公司，整合韩中两国的内容产业资源与制作能力，开发面向全球市场的影视作品，进一步拓展国际内容市场。 樊路远在阿里系工作多年，曾参与推动支付宝、余额宝等金融科技业务的发展，后担任阿里影业以及阿里大文娱董事长兼CEO，负责以优酷、大麦娱乐等主要平台为基础的内容业务。 上个月，樊路远卸任阿里所有职务，决定独立创业，此次选择Artist Company作为首个合作伙伴，着手布局新的内容产业项目。 Artist Company是知名演员李政宰与郑雨盛于2016年共同创立的经纪公司，今年10月，郑雨盛提前卸任公司内部董事职务。",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/sz_mmbiz_jpg/nEWyk3hdcmnI7pRZuYNW5xupk3TzqBXNLbTBAU8sJPqTVCYjqRia0AibPzzVEQWBGMjmPI1T3gkrY7pspIYWvdYhA83t1n3stEAL0eMiasVn7I/0?wx_fmt=jpeg",
+      "date_modified": "2026-12-16T23:43:59Z",
+      "date_published": "2026-12-16T23:43:59Z",
+      "summary": "韩国文化内容企业Artist Company与樊路远签署谅解备忘录，计划成立新的电影及视频内容公司，整合韩中内容产业资源与制作能力，开发面向全球市场的影视作品。签约仪式于本月8日在北京举行，李政宰等出席。樊路远上月卸任阿里所有职务后独立创业，此次选择Artist Company作为首个合作伙伴。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "d2146f4812f96fbf496df9fe2f47756657cf1d8d94231033e4f699782f09ab83",
+        "generated_at": "2026-12-17T00:33:19.578303Z"
+      }
+    },
+    {
       "id": "44a0b7c5309ebf6fc0826d8f04a5dcdb8f31fc481d0c7b4bed89566a14bf8ed5",
       "title": "梁汝波：视频生成仅占字节推理 Tokens总量的1.4%",
       "url": "https://mp.weixin.qq.com/s/sk1dlEd9T6LiUFwqDFbfiw",
