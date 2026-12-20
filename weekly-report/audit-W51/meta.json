@@ -1,0 +1,21 @@
+{
+  "snapshot": "f8117e78405d2af7220d71f3ad56bf46fceea7ba",
+  "snapshotGeneratedAt": "2026-12-20T11:52:40.000Z",
+  "mainBaseline": "f8b6a5312d9179fd476ec98bfd3086fc96ca5973",
+  "timezone": "Asia/Shanghai",
+  "periodStart": "2026-12-14T00:00:00+08:00",
+  "periodEndExclusive": "2026-12-20T20:00:00+08:00",
+  "readSourceCount": 24,
+  "totalSourceCount": 24,
+  "activeSourceCount": 23,
+  "rawArticleCount": 292,
+  "captureIdCount": 258,
+  "fullBodySummaryIdCount": 246,
+  "articleCount": 255,
+  "officialArticleCount": 32,
+  "titleOnlyCount": 12,
+  "duplicateCount": 37,
+  "probableDuplicateGroups": 1,
+  "collectorErrors": 0,
+  "audit": "audit-W51/articles.json"
+}
