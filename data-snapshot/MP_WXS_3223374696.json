@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "9521c91fbaeebc835ed8290dbbef314e1a667a100a4c6b6311a7bb8dbaa5511d",
+      "title": "字节吴永辉即将离职",
+      "url": "https://mp.weixin.qq.com/s/zfCgAdyc1yT_CgvDnsGzdg",
+      "content_html": "",
+      "description": "深夜大消息，seed原负责人吴永辉将要离职。和多位内部同学确认，吴永辉已经和下面人说了要走，理由是“个人原因”，目前消息在各个小群快速传播中，公司内部还没有官宣。在本月字节刚完成的“地震级”调整中，汝波亲自下场管seed，项亮、时光、李成刚等多人汇报对象从吴永辉变成梁汝波。有一些同学猜测，也许公司高层对大模型研发进展并不算满意。吴永辉于2025年初加入并接手字节SEED，至今大约2年，此前在谷歌deepmind任研究副总裁，作为Google Fellow（L10），是谷歌最高技术梯队中的一员。AI的进化和学习速度，目前已经超越了人类，仅最近1个月，Gemini 4、Gpt6.3、Opus5.6轮番炸场。谁也不知道明年会发生什么，但可以确定的是，明年一定会发生更多新变化。2027，拭目以待。",
+      "body_text": "深夜大消息，seed原负责人吴永辉将要离职。和多位内部同学确认，吴永辉已经和下面人说了要走，理由是“个人原因”，目前消息在各个小群快速传播中，公司内部还没有官宣。在本月字节刚完成的“地震级”调整中，汝波亲自下场管seed，项亮、时光、李成刚等多人汇报对象从吴永辉变成梁汝波。有一些同学猜测，也许公司高层对大模型研发进展并不算满意。吴永辉于2025年初加入并接手字节SEED，至今大约2年，此前在谷歌deepmind任研究副总裁，作为Google Fellow（L10），是谷歌最高技术梯队中的一员。AI的进化和学习速度，目前已经超越了人类，仅最近1个月，Gemini 4、Gpt6.3、Opus5.6轮番炸场。谁也不知道明年会发生什么，但可以确定的是，明年一定会发生更多新变化。2027，拭目以待。",
+      "image": null,
+      "date_modified": "2026-12-24T14:05:37Z",
+      "date_published": "2026-12-24T14:05:37Z",
+      "summary": "字节Seed原负责人吴永辉已向团队表示将因“个人原因”离职，公司尚未官宣。本月字节刚完成调整，梁汝波亲自管理Seed，项亮、时光、李成刚等人改为向梁汝波汇报；有员工猜测高层对大模型研发进展不满意。吴永辉2025年初加入并接手Seed，此前任谷歌DeepMind研究副总裁、Google Fellow。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "8b2f4124b9002aeaaccc374da616ff0e95e79b86d0bf546a7c907547820fd10b",
+        "generated_at": "2026-12-24T14:33:46.143016Z"
+      }
+    },
+    {
       "id": "a3e9fe21d0d5f391bef4a35a81864c323a6015e3e3a378464fa182ec52cd5bc8",
       "title": "今日大厂员工事：红果迎来调整，张超scope扩大；鹅厂撤销优图实验室；京东零售架构调整；蚂蚁消金测试研发合并；阿里token政策调整",
       "url": "https://mp.weixin.qq.com/s/nzhutfjQpXvIzSYoTdLdRw",
