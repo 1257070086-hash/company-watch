@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "be350881266802277668926909f58abff46e051027f9413a3ee693bbfbb336ae",
+      "title": "原字节Seed一号位吴永辉即将离职",
+      "url": "https://mp.weixin.qq.com/s/ZB77Jtss0PWjNDLzgViJBg",
+      "content_html": "",
+      "description": "原字节Seed一号位吴永辉即将离职 北京时间12月24日，据Information消息，原字节Seed负责人吴永辉即将因“个人原因”离开字节，字节官方暂时没有回应。 据三位知情人士透露，吴永辉已向员工告知该决定，理由为“个人原因”，官方尚未发布公告。本月早些时候，他所掌管的Seed AI部门负责人一职，由字节跳动CEO梁汝波接任。吴永辉和项亮、李成刚、唐晟宇、秦禹嘉、周畅、王雨轩、朱文佳、Adam Wang一起向梁汝波汇报。 2025年2月17日，在谷歌工作长达17年的“Google Fellow”吴永辉离职，加入字节，担任大模型团队Seed基础研究负责人，专注大模型基础研究探索、AI for science等偏长期的研究探索工作，汇报给字节跳动CEO梁汝波。 根据资料，吴永辉2008年加州大学河滨分校博士毕业后即加入谷歌，最初在搜索排名小组负责搜索算法工作。 2014年，吴永辉加入Google Brain转向深度学习方向的研究，在机器翻译、语音识别及合成、语言模型等方向均有贡献，是Google神经机器翻译项目及RankBrain项目的主要贡献者之一。 2023年，因为深度学习领域的持续研究贡献，吴永辉博士被谷歌晋升为“Google Fellow”和谷歌DeepMind的研究副总裁。",
+      "body_text": "原字节Seed一号位吴永辉即将离职 北京时间12月24日，据Information消息，原字节Seed负责人吴永辉即将因“个人原因”离开字节，字节官方暂时没有回应。 据三位知情人士透露，吴永辉已向员工告知该决定，理由为“个人原因”，官方尚未发布公告。本月早些时候，他所掌管的Seed AI部门负责人一职，由字节跳动CEO梁汝波接任。吴永辉和项亮、李成刚、唐晟宇、秦禹嘉、周畅、王雨轩、朱文佳、Adam Wang一起向梁汝波汇报。 2025年2月17日，在谷歌工作长达17年的“Google Fellow”吴永辉离职，加入字节，担任大模型团队Seed基础研究负责人，专注大模型基础研究探索、AI for science等偏长期的研究探索工作，汇报给字节跳动CEO梁汝波。 根据资料，吴永辉2008年加州大学河滨分校博士毕业后即加入谷歌，最初在搜索排名小组负责搜索算法工作。 2014年，吴永辉加入Google Brain转向深度学习方向的研究，在机器翻译、语音识别及合成、语言模型等方向均有贡献，是Google神经机器翻译项目及RankBrain项目的主要贡献者之一。 2023年，因为深度学习领域的持续研究贡献，吴永辉博士被谷歌晋升为“Google Fellow”和谷歌DeepMind的研究副总裁。",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_jpg/nEWyk3hdcmmEG7zl3ErEQsSUWc1hYSvzNSbTBOa0NI08guiadOrnYxKGRdIXEq1B40ejtBtcppApHvdzK8lgAmLPY1m0kujDMwkvGB1JIdTg/0?wx_fmt=jpeg",
+      "date_modified": "2026-12-24T13:30:37Z",
+      "date_published": "2026-12-24T13:30:37Z",
+      "summary": "据三位知情人士透露，原字节Seed负责人吴永辉已向员工告知将因“个人原因”离开字节，官方尚未回应；本月早些时候，其Seed AI部门负责人一职已由字节跳动CEO梁汝波接任。吴永辉2025年2月从谷歌离职加入字节，担任Seed基础研究负责人，此前在谷歌工作17年，是Google神经机器翻译及RankBrain项目的主要贡献者之一。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "0b72aa9cf3eb793e11d35c539a14715e67a62a0cb6033d3abb2e80e51745e119",
+        "generated_at": "2026-12-24T13:53:44.613863Z"
+      }
+    },
+    {
       "id": "5b93c81f3ccd4fb54f41521ac52d1f3f6f1ebbcdee013dc6329b316a9fa5e475",
       "title": "腾讯撤销优图实验室，并入CSIG其他部门",
       "url": "https://mp.weixin.qq.com/s/eFd_n6OQ9CHNylXem8Hbnw",
