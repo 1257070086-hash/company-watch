@@ -4,6 +4,27 @@
   "home_page_url": "",
   "items": [
     {
+      "id": "7e1bb642f924df121056736d6e4781d1fa7d43ec87544bf7cbc67e01af96627e",
+      "title": "字节公关：Seedance推理由老旧型号芯片完成",
+      "url": "https://mp.weixin.qq.com/s/I2xMQ0i-8VRHh_HYae4Bmw",
+      "content_html": "",
+      "description": "12月30日晚，豆包公关负责人刘星在社交媒体回应：字节最近获得的国产算力没有用于Seedance的推理。Seedance推理主要由老旧型号芯片完成。另外，SeedanceARR接近45亿美元的信息也是完全错误的，和实际差距较大。 据刘星透露，Seedance作为DIT模型并不使用高端卡进行推理服务，主要是使用之前为搜推广业务设计的旧芯片以及其他低端卡进行推理服务。字节对国产卡使用和适配是很早的。字节在24年就使用国产卡在豆包进行大规模推理，25年又使用国产卡做了大语言模型的大规模训练，应该是中国最早完成国产卡大规模推理和训练的公司。 刘星此回应是针对12月30日下午晚点latePost的独家报道，其在报道中称，字节跳动旗下视频生成模型 Seedance 年化经常性收入（ARR）在下半年一度接近 45 亿美元，约为 6 月的两倍多，但目前已回落。 同时，字节计划在 2027 年春节前后推出 Seedance 3.0，其参数规模在视频生成模型中前所未见。字节还将重点强化该模型的 Agent 功能。",
+      "body_text": "12月30日晚，豆包公关负责人刘星在社交媒体回应：字节最近获得的国产算力没有用于Seedance的推理。Seedance推理主要由老旧型号芯片完成。另外，SeedanceARR接近45亿美元的信息也是完全错误的，和实际差距较大。 据刘星透露，Seedance作为DIT模型并不使用高端卡进行推理服务，主要是使用之前为搜推广业务设计的旧芯片以及其他低端卡进行推理服务。字节对国产卡使用和适配是很早的。字节在24年就使用国产卡在豆包进行大规模推理，25年又使用国产卡做了大语言模型的大规模训练，应该是中国最早完成国产卡大规模推理和训练的公司。 刘星此回应是针对12月30日下午晚点latePost的独家报道，其在报道中称，字节跳动旗下视频生成模型 Seedance 年化经常性收入（ARR）在下半年一度接近 45 亿美元，约为 6 月的两倍多，但目前已回落。 同时，字节计划在 2027 年春节前后推出 Seedance 3.0，其参数规模在视频生成模型中前所未见。字节还将重点强化该模型的 Agent 功能。",
+      "image": "https://img.hhbboo.com/mm/mmbiz.qpic.cn/mmbiz_jpg/nEWyk3hdcmmicl4tCVT2J5DgAUbgkXOJfD9elpoA4kAMrhVWYtnzBgtzTTm7ibM6rXpHoqmMoa7dUNKOvicXwssHEe1oWYUgUhzueLfq8WvygI/0?wx_fmt=jpeg",
+      "date_modified": "2026-12-30T11:41:20Z",
+      "date_published": "2026-12-30T11:41:20Z",
+      "summary": "豆包公关负责人刘星回应称，字节近期获得的国产算力未用于Seedance推理，Seedance推理主要由老旧型号芯片及其他低端卡完成，且其ARR接近45亿美元的说法完全错误、与实际差距较大。刘星还表示，字节2024年已用国产卡在豆包大规模推理，2025年又用国产卡完成大语言模型大规模训练。",
+      "summary_meta": {
+        "status": "done",
+        "source": "deepseek",
+        "basis": "full_body",
+        "model": "deepseek-flash",
+        "prompt_version": "full-body-v1",
+        "body_hash": "406c01938635043ba5c0af6e0cc0d0af92ce30ce26151a56e970d9b33da5e07b",
+        "generated_at": "2026-12-30T12:14:09.200764Z"
+      }
+    },
+    {
       "id": "330f1d533ab087bc36a0421082cce9f6c59a28d4f66a251792c9b1e039c92033",
       "title": "小红书“年度诗篇”刷屏，AI助手点点深度参与年度报告",
       "url": "https://mp.weixin.qq.com/s/iQSaIwdMSxITfg2mp4YfPQ",
